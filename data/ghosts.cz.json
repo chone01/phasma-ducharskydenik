@@ -50,11 +50,21 @@
       "data": "Když tě vidí, zrychlí na maximum už asi za 9 sekund. Ostatním to trvá 13 sekund.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Při plném zrychlení má asi 2,5 m/s. Raději tě honí, než aby hledal jinde.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "Lov skončí, když vleze do stejné skrýše, ve které tě viděl. Jen to, že tě viděl se schovat, nestačí.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "V oficiální skrýši (skříň, skříňka) tě nezabije, lov tam skončí.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -128,6 +138,16 @@
       "data": "Často chodí za svým cílem i mimo svou místnost.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Je to vždy žena. Při eventech ráda zpívá.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Na cíl platí i to, když je venku: lov se dál řídí jeho příčetností.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -143,6 +163,16 @@
      },
      {
       "data": "Krucifix proti ní má větší dosah.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Dokáže se vydat přímo za cílem a cestou nenechá EMF. Zachytíš to pohybovými senzory.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Výkřik na mikrofonu nebo diktafonu je silná stopa.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -209,6 +239,16 @@
      },
      {
       "data": "Do 10 m rozhoduje jen to, jestli se hráč hýbe: pohyb 2,25 m/s, stání 1,2 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Je to vždy žena.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Když v dosahu 10 m nikdo není, loví od 50 %.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -284,6 +324,16 @@
       "data": "Zpomaluje ho sebrání předmětu, vypínač, pojistky, kohoutek nebo spotřebič. Každá věc se počítá jen jednou.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Počítají se i věci použité daleko od ducha, klidně v dodávce nebo venku.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Nezrychluje, když tě vidí. Sám méně často otevírá dveře a cvaká vypínači.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -299,6 +349,11 @@
      },
      {
       "data": "Vaše vlastní vybavení ani věci, které hodí duch, se nepočítají.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Počítadlo se vynuluje i po pokusu o lov, například když ho zastaví krucifix.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -362,6 +417,11 @@
       "data": "Lovy přicházejí brzy a často, i na začátku vyšetřování.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Běžně loví už od 70 % příčetnosti, dřív než většina duchů.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -377,6 +437,16 @@
      },
      {
       "data": "Krucifix proti němu má větší dosah.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Vzácně umí zahájit lov při JAKÉKOLI příčetnosti, i hned na začátku.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Dosah krucifixu je proti němu asi o polovinu větší.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -445,11 +515,26 @@
       "data": "Schovávat se nemá smysl, vždy přijde přímo k tobě.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví až od 40 % příčetnosti, tedy později než většina.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Vždy ví, kde jsi. Utíkej do širokého místa a obcházej ho.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "Na Spirit Box může zblízka odpovědět těžkým oddechováním.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Spirit Box dává jistě (pokud obtížnost nějaký důkaz povoluje). Asi každá třetí odpověď do 1 m je těžké oddechování.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -518,6 +603,11 @@
       "data": "Normální: 1,7 m/s. Sůl, kadidlo nebo krucifix ho rozzuří.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "V normálním stavu loví od 50 %.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -533,6 +623,16 @@
      },
      {
       "data": "Oslabený: 1,36 m/s, loví od 40 %, kadidlo ho oslepí na 6 s a krucifix má o 1 m větší dosah.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Po šlápnutí do soli se v normálním stavu rozzuří až za 2 sekundy, po kadidle a krucifixu hned.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Z oslabeného stavu ho sůl, kadidlo nebo krucifix vrátí do normálního (po soli za 3 sekundy). Spustí to sůl jakékoli úrovně.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -601,11 +701,21 @@
       "data": "Málokdy odchází na dlouhé procházky.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 % a má běžných 1,7 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "D.O.T.S. siluetu ukáže jen na záznamu kamery a jen když s ní v místnosti nikdo není.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "D.O.T.S. dává jistě (pokud obtížnost nějaký důkaz povoluje).",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -674,6 +784,11 @@
       "data": "Nezrychluje tím, že tě vidí. Rozhoduje jen teplota místnosti.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Plnou rychlost 2,7 m/s má při 0 °C a méně. Loví od 50 %.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -684,6 +799,11 @@
      },
      {
       "data": "Při vypnutých pojistkách je mu při lovu vidět dech z úst.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Mrazivé teploty dává jistě (pokud obtížnost nějaký důkaz povoluje).",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -750,6 +870,11 @@
      },
      {
       "data": "Do 3 m od tebe zase zpomalí na běžnou rychlost.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pojistky sám vypnout neumí, může je jen přetížit světly. Loví od 50 %.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -825,11 +950,26 @@
       "data": "Hlas a zapnutou elektroniku vnímá na běžnou vzdálenost.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 %, ale když někdo v jeho místnosti sprintuje, už od 70 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Běžně 1,7 m/s. Když tě zaslechne dál než 5 m, jde na 2,21 m/s a může se rozjet až na 3,65 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "Vidí tě jen do 5 m a jen když se hýbeš. Když stojíš úplně tiše, nenajde tě.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Nikdy neudělá event, kdy jde nebo běží za tebou, ani obláček mlhy.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -898,11 +1038,26 @@
       "data": "Raději vypíná světla a rozbíjí žárovky.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Ve tmavé místnosti loví už od 60 %, v rozsvícené až od 40 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Sám světlo nikdy nerozsvítí.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "Světlo, které právě rozsvítíš, umí hned zase zhasnout.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Raději dělá eventy s prasknutím žárovky. Nech v jeho místnosti svítit, ať snížíš riziko lovu.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -971,6 +1126,11 @@
       "data": "Když tě přitom vidí, může se dostat až na 3,71 m/s, nejvíc ze všech duchů.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 %. Spirit Box dává jistě (pokud obtížnost nějaký důkaz povoluje).",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -981,6 +1141,11 @@
      },
      {
       "data": "Kadidlo ho při lovu oslepí asi na 7 sekund (ostatní na 5).",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Proklít tě může i zvuk nahraný diktafonem. Prokletému klesá příčetnost dvakrát rychleji.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1049,6 +1214,11 @@
       "data": "Na parabolickém mikrofonu je slyšet častěji.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Rychlost 1,7 m/s, loví od 50 %.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -1067,6 +1237,11 @@
      {
       "type": "Behavior",
       "data": "Baterka už bliká, ale kroky uslyšíš až úplně zblízka.",
+      "definitive": false
+     },
+     {
+      "type": "Behavior",
+      "data": "Baterka začne blikat asi na 10 m. Porovnej, kdy poprvé uslyšíš kroky.",
       "definitive": false
      }
     ],
@@ -1117,6 +1292,11 @@
       "data": "Otisky mizí rychleji a asi ve čtvrtině případů nenechá žádné.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 %, rychlost 1,7 m/s. UV dává jistě (pokud obtížnost nějaký důkaz povoluje).",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -1127,6 +1307,11 @@
      },
      {
       "data": "Při delším lovu na jeden záblesk změní vzhled.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Otisky po něm umí zmizet dvakrát rychleji. Zvláštní je zhruba každý šestý.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1195,11 +1380,26 @@
       "data": "Klidný: pomalejší (asi 1,45 m/s) a loví až s velmi nízkou příčetností.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Začíná klidný. Asi minutu po otevření vchodových dveří se rozzuří a pak střídá po 2 minutách, i uprostřed lovu.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Klidný loví až od 10 % příčetnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "Agresivní: rychlejší (asi 1,96 m/s) a loví už od 65 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Lov zahájený v agresivním stavu je o 20 % kratší.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1266,6 +1466,11 @@
      },
      {
       "data": "Při lovu je vidět déle než ostatní.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 %, rychlost 1,7 m/s. Je aktivnější, když je u něj víc lidí.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1346,6 +1551,11 @@
       "data": "Plamen blízko něj funguje jako krucifix, ale uhasne.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "U zapáleného ohně loví až od 40 %. Rychlost 1,7 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -1356,6 +1566,11 @@
      },
      {
       "data": "Když zrovna lovit nemůže (kadidlo, pauza mezi lovy), lov odloží na později.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Plamen chrání asi do 4 m a použije se dřív než krucifix.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1424,6 +1639,11 @@
       "data": "Občas se vydá k náhodnému hráči.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 %, rychlost 1,7 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -1434,6 +1654,16 @@
      },
      {
       "data": "Po vyfocení zmizí a na fotce není, i když se fotka počítá jako duch.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Když se vydá za hráčem, v místě, kde skončí, zůstane EMF 2 ve výšce hlavy.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Focení nebo natáčení ho nechá zmizet, i siluetu v D.O.T.S.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1502,11 +1732,21 @@
       "data": "Při lovu háže věci skoro bez přestávky.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 %, rychlost 1,7 m/s. Při lovu hodí věc zhruba každou půlsekundu.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "Umí hodit celou hromadu naráz. Za každou hozenou věc ti klesne příčetnost.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Hromadné hození ubírá hráčům poblíž asi 2 % příčetnosti za každou věc.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1573,6 +1813,11 @@
      },
      {
       "data": "Počítá se vybavení, které držíš i které leží na zemi.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Elektroniku „cítí“ asi na 6 m na malých, 8 m na středních a 10 m na velkých mapách.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1653,6 +1898,11 @@
       "data": "Jakmile tě uvidí nebo uslyší, běží 3 m/s na místo, kde tě zjistil, a pak pomalu zpomaluje.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Nezrychluje postupně, skočí rovnou z 1 na 3 m/s. Loví od 50 %.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -1726,11 +1976,26 @@
       "data": "Platí to pro kteroukoli místnost, nejen pro jeho oblíbenou.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví až od 35 % příčetnosti a patří k nejméně aktivním duchům.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Častěji dělá event s obláčkem mlhy. Čím nižší příčetnost, tím víc eventů.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "Ukazuje se spíš jako stín než v plné podobě.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Jako jediný se ukáže jako stín u vyvolávacího kruhu, hrací skříňky a opičí tlapky.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1792,6 +2057,11 @@
     "behaviors": [
      {
       "data": "Chová se úplně obyčejně, poznáš ho hlavně vyloučením.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 %, rychlost 1,7 m/s.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1867,11 +2137,21 @@
       "data": "Nezrychluje, když tě vidí.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Stárne zhruba po 1 až 2 minutách, pokud je někdo v jeho místnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "Stárne, když jsou hráči u něj. Hranice pro lov postupně klesá ze 75 % na 15 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "S každým zestárnutím zpomalí a loví až s nižší příčetností.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -1935,6 +2215,11 @@
       "data": "Kopíruje chování i schopnosti jiného ducha a časem ho může vyměnit.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Ducha mění po 30 sekundách až 2 minutách a přebírá i jeho rychlost a hranici lovu.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -1964,6 +2249,10 @@
      {
       "type": "Behavior",
       "data": "V místnosti ducha po pečlivé kontrole kamerou nejsou žádné Orby."
+     },
+     {
+      "type": "Behavior",
+      "data": "Našel jsi EMF 5, D.O.T.S. nebo zápis v knize. Mimic je nemá."
      }
     ]
    }
@@ -2008,11 +2297,21 @@
       "data": "Lov má rychlost buď 1,5 m/s, nebo 1,9 m/s.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 %. Rychlost se vybírá pro každý lov zvlášť.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "Lov může začít u kteréhokoli z obou míst, takže začíná i daleko od jeho místnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Umí udělat dvě interakce na různých místech do 2 sekund po sobě.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -2076,11 +2375,26 @@
       "data": "Do soli nikdy nešlápne, takže po ní nenechá UV stopy.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 %, rychlost 1,7 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
      {
       "data": "Umí se přenést k hráči. V tom místě pak zachytíš EMF, i když tam předtím nebyl.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Po přenesení k hráči zůstane EMF 2 nebo 5 dole u jeho nohou.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Nezpomalí ho ani sůl 3. úrovně.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -2142,6 +2456,11 @@
     "behaviors": [
      {
       "data": "Mluvení v jeho blízkosti ho dráždí.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Bez mluvení loví od 50 %, rychlost 1,7 m/s.",
       "include_on_card": true,
       "is_0_evi": true
      }
@@ -2217,6 +2536,11 @@
       "data": "Rád hýbe dveřmi.",
       "include_on_card": true,
       "is_0_evi": true
+     },
+     {
+      "data": "Loví od 50 %, rychlost 1,7 m/s. Při lovu dveře otevírá a zavírá.",
+      "include_on_card": true,
+      "is_0_evi": true
      }
     ],
     "abilities": [
@@ -2227,6 +2551,11 @@
      },
      {
       "data": "Kadidlo v jeho místnosti ho tam na čas zadrží, nechodí pryč.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Kadidlo ho v místnosti drží asi 90 sekund.",
       "include_on_card": true,
       "is_0_evi": true
      }
