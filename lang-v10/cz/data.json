@@ -152,5 +152,6 @@
  "{{copy_share_link}}": "Kopírovat odkaz",
  "{{copied}}": "Zkopírováno!",
  "{{credit_short}}": "Autor originálu: <b>Ty Bayn (Zero-Network)</b> · <a href=\"https://tybayn.github.io/phasmo-cheat-sheet/\" target=\"_blank\">otevřít originál</a>",
- "{{credit}}": "Upravená verze projektu <a href=\"https://tybayn.github.io/phasmo-cheat-sheet/\" target=\"_blank\">Unofficial Phasmo Cheat Sheet</a> od Ty Bayn (Zero-Network). <a href=\"https://github.com/chone01/Phasma-ducharskydenik\" target=\"_blank\">Zdrojový kód</a>, licence <a href=\"LICENSE\" target=\"_blank\">AGPL-3.0</a>. Neoficiální web, není spojený s Kinetic Games."
+ "{{credit}}": "Upravená verze projektu <a href=\"https://tybayn.github.io/phasmo-cheat-sheet/\" target=\"_blank\">Unofficial Phasmo Cheat Sheet</a> od Ty Bayn (Zero-Network). <a href=\"https://github.com/chone01/Phasma-ducharskydenik\" target=\"_blank\">Zdrojový kód</a>, licence <a href=\"LICENSE\" target=\"_blank\">AGPL-3.0</a>. Neoficiální web, není spojený s Kinetic Games.",
+ "{{data_link_h4}}": "Duchové"
 }
