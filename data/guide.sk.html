@@ -993,3 +993,894 @@
     </div>
     <div onclick="showSearch()" class="wiki-search">{{search}} >></div>
 </div>
+
+<div id="wiki-cursed-possession" class="wiki_title accordian" onclick="accordian(this)">Prekliate predmety</div>
+<div class="wiki_details" style="height:0px;display:none">
+    <div id="wiki-haunted-mirror" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Strašidelné zrkadlo</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            
+            <b class="header">Ako funguje:</b>
+            Keď zrkadlo držíš a použiješ ho, ukáže duchovu obľúbenú miestnosť.
+        </div>
+        <div class="text">
+            <b class="header">Cena:</b>
+            Pozeranie do zrkadla uberá 7,5 % príčetnosti za sekundu, najmenej 20 %.
+        </div>
+        <div class="text">
+            <b class="header">Prekliaty lov:</b>
+            Zrkadlo praskne, keď ti dôjde príčetnosť: buď ho používaš pridlho, alebo ho skúsiš použiť s menej než 20 %. Prasknutie spustí prekliaty lov.
+        </div>
+        <hr>
+        <div class="text">
+            <b class="header">Poznámky:</b>
+            <ul>
+                <li>
+                    Počas používania sa v obľúbenej miestnosti objaví svetlo. Ostatní ju podľa neho môžu nájsť.<br>
+                    
+                </li>
+                <li>
+                    Ostatní hráči počas používania vidia miestnosť v zrkadle tiež.
+                    
+                </li>
+            </ul>
+        </div>
+        
+    </div>
+
+    <div id="wiki-monkey-paw" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Opičia labka</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            
+            <b class="header">Ako funguje:</b>
+            Pri labke si môžeš niečo želať. Želanie ti dá informáciu alebo vynúti aktivitu, ale každé niečo stojí. Po platnom želaní sa jeden prst ohne a želanie sa splní.
+        </div>
+        <div class="text">
+            <b class="header">Želania (čo získaš / čo to stojí):</b>
+            <i class="i-header">„I wish to see the ghost“ (chcem vidieť ducha)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Duch sa ukáže tam, kde práve je.</li>
+                <li class="wiki-red">Po evente sa začne lov a počas celého lovu vidíš horšie.</li>
+            </ul>
+            <hr>
+            <i class="i-header">„I wish for activity“ (chcem aktivitu)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Na 2 minúty zdvojnásobí všetku aktivitu ducha.</li>
+                <li class="wiki-red">Poistky sa pokazia a vchodové dvere sa na 2 minúty zamknú.</li>
+            </ul>
+            <hr>
+            <i class="i-header">„I wish for sanity“ (chcem príčetnosť)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Všetkým zrovná príčetnosť na 50 %.</li>
+                <li class="wiki-red">Obľúbená miestnosť ducha sa zmení na náhodnú a úbytok príčetnosti sa zrýchli o 50 %.</li>
+            </ul>
+            <hr>
+            <i class="i-header">„I wish the ghost was trapped“ (nech je duch uväznený)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Duch je 1 minútu zamknutý vo svojej miestnosti. Nemôže loviť, túlať sa ani používať schopnosti.</li>
+                <li class="wiki-red">Zamknú sa dvere v miestnosti hráča a po minúte sa začne lov (po ochrannom čase sa odomkne 25 % dverí).</li>
+            </ul>
+            <hr>
+            <i class="i-header">„I wish for life“ (chcem život)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Oživí mŕtveho hráča.</li>
+                <li class="wiki-red">S 50% šancou zomrie ten, kto si želal.</li>
+            </ul>
+            <hr>
+            <i class="i-header">„I wish to be safe“ (chcem byť v bezpečí)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Uvoľní najbližší zablokovaný úkryt.</li>
+                <li class="wiki-red">V tej miestnosti sa rozbije svetlo a duch hráča vycíti alebo začuje z akejkoľvek diaľky.</li>
+            </ul>
+            <hr>
+            <i class="i-header">„I wish to leave“ (chcem odísť)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Odomkne všetky východy (funguje aj pri love).</li>
+                <li class="wiki-red">Na 5 sekúnd si pomalší a vidíš horšie.</li>
+            </ul>
+            <hr>
+            <i class="i-header">„I wish for knowledge“ (chcem vedieť viac)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Vyškrtne z denníka 1 nesprávny dôkaz aj s duchmi, ktorí k nemu patria.</li>
+                <li class="wiki-red">V blízkosti hráča sa začne lov a hráč až do smrti alebo konca hry horšie vidí a počuje.</li>
+            </ul>
+            <hr>
+            <i class="i-header">„I wish for [počasie]“</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Zmení počasie na to, ktoré povieš.</li>
+                <li class="wiki-red">Uberie 25 % príčetnosti.</li>
+            </ul>
+            <hr>
+            <i class="i-header">„I wish for anything“ (čokoľvek)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Náhodne vyberie jedno zo želaní vyššie.</li>
+            </ul>
+        </div>
+        <hr>
+        <div class="text">
+            <b class="header">Poznámky:</b>
+            <ul>
+                <li>Počet vystretých prstov ukazuje, koľko želaní v tejto zákazke ešte zostáva.</li>
+                <li>Každé želanie sa dá použiť len raz za zákazku. Pri rovnakej otázke sa prsty len zavrtia.</li>
+                <li>
+                    Jedine Shade sa pri evente od labky môže ukázať ako tieň.<br>
+                    
+                </li>
+                
+            </ul>
+        </div>
+        
+    </div>
+
+    <div id="wiki-music-box" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Hracia skrinka</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            
+            <b class="header">Ako funguje:</b>
+            Po spustení chvíľu hrá. Keď je do 20 m od ducha, začne duch spievať s ňou a prezradí, kde je, ale zostane neviditeľný.
+            Keď sa dostane do 5 m, duch začne event: ukáže sa a ide ku skrinke.<br>
+        </div>
+        <div class="text">
+            <b class="header">Cena:</b>
+            Do 3 m od hrajúcej skrinky strácaš 2,6 % príčetnosti za sekundu, za celú skladbu až 77 % (rátané na 30 sekúnd).
+        </div>
+        <div class="text">
+            <b class="header">Prekliaty lov:</b>
+            Prekliaty lov sa začne, keď:
+            <ul>
+                <li>skrinku hodíš namiesto položenia, takže sa zabuchne,</li>
+                <li>hráčovi klesne príčetnosť na 0 %,</li>
+                <li>event, keď duch viditeľne ide ku skrinke, trvá dlhšie ako 5 sekúnd,</li>
+                <li>duch dôjde k hráčovi alebo ku skrinke.</li>
+            </ul>
+        </div>
+        <hr>
+        <div class="text">
+            <b class="header">Poznámky:</b>
+            <ul>
+                <li>Skrinka sa môže zavrieť aj bez lovu: keď v oblasti nikto nie je alebo keď duch nie je dosť blízko, kým hudba dohrá.</li>
+                <li>
+                    Jedine Shade sa pri evente so skrinkou môže ukázať ako tieň.<br>
+                    
+                </li>
+            </ul>
+        </div>
+        
+    </div>
+
+    <div id="wiki-ouija-board" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Ouija doska</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            
+            <b class="header">Ako funguje:</b>
+            Dosky sa môžeš pýtať na ducha a kde je. Na platnú otázku odpovedá tak, že ukazovateľom hláskuje. Keď skončíš, musíš sa rozlúčiť („goodbye“). Otázky sa hovoria po anglicky.
+        </div>
+        <div class="text">
+            <b class="header">Otázky:</b>
+            <i class="i-header">„Where are you?“ (kde si)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Povie miestnosť, kde duch práve je (nie obľúbenú).</li>
+                <li class="wiki-red">Cena: 50 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„Are you here? / Are you close?“ (si tu / si blízko)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Povie, či je duch v tej istej miestnosti ako hráč.</li>
+                <li class="wiki-red">Cena: 20 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„Where is the bone?“ (kde je kosť)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Povie miestnosť, kde je kosť.</li>
+                <li class="wiki-red">Cena: 20 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„Hide and seek?“ (na skrývačku)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Odpočíta od 5 a začne lov.</li>
+                <li class="wiki-red">Cena: 0 % (doska sa rozbije)</li>
+            </ul>
+            <hr>
+            <i class="i-header">„Do you respond to everyone?“ (odpovedáš všetkým)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Odpovie, či duch pri Spirit Boxe chce, aby si bol sám.</li>
+                <li class="wiki-red">Cena: 20 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„How old are you?“ (koľko máš rokov)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Vráti aktuálny vek ducha. Keď sa číslo zmení, je to Thaye.</li>
+                <li class="wiki-red">Cena: 5 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„When did you die?“ (kedy si zomrel)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Vráti náhodné číslo.</li>
+                <li class="wiki-red">Cena: 5 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„What is my sanity?“ (akú mám príčetnosť)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Healthy (nad 80 %), Good (60–80 %), Average (40–60 %), Bad (20–40 %), Awful (pod 20 %)</li>
+                <li class="wiki-red">Cena: 5 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„How insane am I?“ (ako veľmi šaliem)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Not Very (nad 50 %), Very (25–50 %), Insane (pod 25 %)</li>
+                <li class="wiki-red">Cena: 5 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„Am I insane?“ (som šialený)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">No (nad 90 %), Maybe (20–90 %), Yes (pod 20 %)</li>
+                <li class="wiki-red">Cena: 5 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„How did you die?“ (ako si zomrel)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Povie príčinu smrti.</li>
+                <li class="wiki-red">Cena: 5 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„How do you feel?“ (ako sa cítiš)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Vráti náhodnú emóciu.</li>
+                <li class="wiki-red">Cena: 5 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„Why are you here?“ (prečo si tu)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">Vráti náhodný dôvod.</li>
+                <li class="wiki-red">Cena: 5 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„Knock Knock“ (klop klop)</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">„Whos there“ (kto je)</li>
+                <li class="wiki-red">Cena: 5 % príčetnosti</li>
+            </ul>
+            <hr>
+            <i class="i-header">„Marco“</i>
+            <ul style="padding: 0px 0px 0px 10px; border-spacing: 0px 10px;">
+                <li class="wiki-green">„Polo“</li>
+                <li class="wiki-red">Cena: 5 % príčetnosti</li>
+            </ul>
+        </div>
+        <hr>
+        <div class="text">
+            <b class="header">Poznámky:</b>
+            <ul>
+                <li>
+                    Keď od aktívnej dosky odídeš alebo sa spýtaš s 0 % príčetnosti, doska zažiari naoranžovo, rozbije sa a začne sa prekliaty lov.<br>
+                    
+                </li>
+            </ul>
+        </div>
+        
+    </div>
+
+    <div id="wiki-summoning-circle" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Vyvolávací kruh</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            
+            <b class="header">Ako funguje:</b>
+            Zapaľovačom zapáliš 5 červených sviečok okolo kruhu. Po zapálení všetkých piatich prebehne event a potom prekliaty lov.
+            Duch sa prenesie do kruhu, urobí event a o 5 sekúnd začne prekliaty lov.<br>
+        </div>
+        <div class="text">
+            <b class="header">Cena:</b>
+            Každá sviečka uberie hráčom v okolí 16 % príčetnosti, všetky spolu 80 %.
+        </div>
+        <div class="text">
+            <b class="header">Prekliaty lov:</b>
+            Po evente pri kruhu duch spustí prekliaty lov.
+        </div>
+        <hr>
+        <div class="text">
+            <b class="header">Poznámky:</b>
+            <ul>
+                <li>
+                    Keď poslednú sviečku zapáliš s menej než 16 % príčetnosti, duch sa objaví bez eventu a hneď loví (lov nie je prekliaty, ale zastaví ho len nepoužitý krucifix 3. úrovne).
+                </li>
+                <li>
+                    Keď duch v tej chvíli už loví, prenesie sa do kruhu a loví ďalej odtiaľ.<br>
+                    
+                </li>
+                <li>
+                    Keď nemáš dosť príčetnosti, akákoľvek sviečka okrem poslednej hneď zhasne.<br>
+                    
+                </li>
+                <li>
+                    Jedine Shade sa pri evente pri kruhu môže ukázať ako tieň.<br>
+                    
+                </li>
+            </ul>
+        </div>
+        
+    </div>
+
+    
+    <div id="wiki-tarot-cards" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Tarotové karty</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            
+            <b class="header">Ako funguje:</b>
+            Z balíčka si ťaháš po jednej karte. Každá niečo urobí duchovi alebo hráčovi. V balíčku je 10 náhodných kariet.
+        </div>
+        <div class="text">
+            <b class="header">Karty:</b>
+            <i class="i-header">The Tower (Veža)</i>
+            <div class="wiki-limg-text">
+                
+                <div class="pad-left">
+                    <p>Na 20 sekúnd zdvojnásobí aktivitu ducha.</p>
+                    <ul>
+                        <li>Šanca na vytiahnutie: 20 %</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <i class="i-header">The Wheel of Fortune (Koleso šťastia)</i>
+            <div class="wiki-limg-text">
+                
+                <div class="pad-left">
+                    <p>Ten, kto kartu vytiahne, získa alebo stratí príčetnosť podľa farby, ktorou karta horí.</p>
+                    <p>
+                        <span class="square green"></span>Zelený plameň: +25 % príčetnosti
+                        <br>
+                        <span class="square red"></span>Červený plameň: −25 % príčetnosti
+                    </p>
+                    <ul>
+                        <li>Šanca na vytiahnutie: 20 %</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <i class="i-header">The Fool (Blázon)</i>
+            <div class="wiki-limg-text">
+                
+                <div class="pad-left">
+                    <p>Nič neurobí.</p>
+                    <p class="smaller-text">Najprv vyzerá ako iná náhodná karta a pri horení sa zmení na Blázna.</p>
+                    <ul>
+                        <li>Šanca na vytiahnutie: 17 %</li>
+                        <li>(100 % počas lovu)</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <i class="i-header">The Devil (Diabol)</i>
+            <div class="wiki-limg-text">
+                
+                <div class="pad-left">
+                    <p>Spustí event pri hráčovi, ktorý je k duchovi najbližšie.</p>
+                    <ul>
+                        <li>Šanca na vytiahnutie: 10 %</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <i class="i-header">Death (Smrť)</i>
+            <div class="wiki-limg-text">
+                
+                <div class="pad-left">
+                    <p>Spustí prekliaty lov.</p>
+                    <ul>
+                        <li>Šanca na vytiahnutie: 10 %</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <i class="i-header">The Hermit (Pustovník)</i>
+            <div class="wiki-limg-text">
+                
+                <div class="pad-left">
+                     <p>Pošle ducha do jeho obľúbenej miestnosti a na 90 sekúnd ho tam zavrie.</p>
+                    <p class="smaller-text">Na lovy a eventy to nemá vplyv.</p>
+                    <ul>
+                        <li>Šanca na vytiahnutie: 10 %</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <i class="i-header">The Sun (Slnko)</i>
+            <div class="wiki-limg-text">
+                
+                <div class="pad-left">
+                    <p>Hráčovi sa príčetnosť vráti na 100 %.</p>
+                    <ul>
+                        <li>Šanca na vytiahnutie: 5 %</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <i class="i-header">The Moon (Mesiac)</i>
+            <div class="wiki-limg-text">
+                
+                <div class="pad-left">
+                    <p>Hráčovi príčetnosť okamžite spadne na 0 %.</p>
+                    <ul>
+                        <li>Šanca na vytiahnutie: 5 %</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <i class="i-header">The High Priestess (Veľkňažka)</i>
+            <div class="wiki-limg-text">
+                
+                <div class="pad-left">
+                    <p>Oživí náhodného mŕtveho hráča pri jeho tele.</p>
+                    <p class="smaller-text">Keď nikto mŕtvy nie je, oživí ďalšieho, kto zomrie. Viac kariet sa nesčíta.<br>(Hráč nemôže v jednom love zomrieť dvakrát.)</p>
+                    <ul>
+                        <li>Šanca na vytiahnutie: 2 %</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <i class="i-header">The Hanged Man (Obesenec)</i>
+            <div class="wiki-limg-text">
+                
+                <div class="pad-left">
+                    <p>Hráča okamžite zabije.<br></p>
+                    <p class="smaller-text">So zapnutou voľbou „Friendly Ghost“ vo vlastnej obťažnosti sa vždy zmení na Blázna.</p>
+                    <ul>
+                        <li>Šanca na vytiahnutie: 1 %</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+    <div id="wiki-voodoo-doll" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9492;</div> Voodoo bábika</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            
+            <b class="header">Ako funguje:</b>
+            V bábike sú špendlíky. Keď jeden zapichneš, duch musí urobiť interakciu. Ktorý špendlík to bude, je náhoda.
+        </div>
+        <div class="text">
+            <b class="header">Cena:</b>
+            Každý špendlík ti uberie 5 % príčetnosti (ten v srdci 10 %).
+        </div>
+        <div class="text">
+            <b class="header">Prekliaty lov:</b>
+            Špendlík v srdci (alebo použitie bábiky s 0 % príčetnosti) spustí prekliaty lov.
+            
+        </div>
+        <hr>
+        <div class="text">
+            <b class="header">Poznámky:</b>
+            <ul>
+                <li>Keď duch nemá v okolí nič, s čím by mohol pohnúť, špendlík len uberie 5 %.</li>
+                <li>
+                    S 0 % príčetnosti sa zapichnú všetky zvyšné špendlíky naraz: prebehne viac interakcií naraz a začne sa prekliaty lov.
+                    
+                </li>
+            </ul>
+        </div>
+        
+    </div>
+
+</div> 
+
+<div id="wiki-evidence-equipment" class="wiki_title accordian" onclick="accordian(this)">Vybavenie</div>
+<div class="wiki_details" style="height:0px;display:none">
+    <div id="wiki-emf-reader" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> EMF detektor</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div id="wiki-emf-use" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Ako používať EMF detektor</div></div>
+        <div class="wiki_details" style="height:0px;display:none">
+            <div id="wiki-emf-use-t1" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Úroveň 1</div></div>
+            <div class="wiki_details" style="height:0px;display:none">
+                <div class="text">
+                    Má ručičku, ktorá ukazuje na číslo podľa úrovne EMF (alebo k nemu). Vo všeobecnosti platí, že ručička musí číslo prekročiť, aby sa rátalo.<br>
+                    <hr>
+                    <b>EMF 2:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>EMF 3:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>EMF 4:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>EMF 5:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                </div>
+                
+            </div>
+            <div id="wiki-emf-use-t2" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Úroveň 2</div></div>
+            <div class="wiki_details" style="height:0px;display:none">
+                <div class="text">
+                    Má 5 farebných svetielok. Koľko ich svieti, taká je úroveň EMF.<br>
+                    <hr>
+                    <b>EMF 2:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>EMF 3:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>EMF 4:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>EMF 5:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                </div>
+                
+            </div>
+            <div id="wiki-emf-use-t3" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9492;</div> Úroveň 3</div></div>
+            <div class="wiki_details" style="height:0px;display:none">
+                <div class="text">
+                    Má displej, ktorý ukazuje úroveň, smer a vzdialenosť k zdroju EMF. Úroveň spoznáš podľa počtu čiarok hore v každej časti.<br>
+                    <hr>
+                    <b>EMF 2:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>EMF 3:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>EMF 4:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>EMF 5:</b>
+                    <div class="img_center">
+                        
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <div id="wiki-dowsing-rods" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Virguľa</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            Virguľa ťa navedie ku kosti (a pri love k duchovi).
+            <br><br>
+            Drž ju a choď po okolí. Keď je kosť v dosahu, pohyb virgule ukazuje, kde je:
+            <ul>
+                <li>keď je kosť mimo dosahu, ramená sa pomaly kývajú vedľa seba,</li>
+                <li>keď je v dosahu a pozeráš sa k nej, ramená sa približujú,</li>
+                <li>naklonenie hore alebo dole znamená, že kosť je na inom poschodí,</li>
+                <li>prekrížia sa, keď sa pozeráš priamo na kosť alebo si veľmi blízko.</li>
+            </ul>
+            <br>
+            <hr>
+            <h4>Úroveň 1</h4>
+            <ul>
+                <li>Neukazuje, na ktorom poschodí kosť je.</li>
+                <li>Musíš stáť.</li>
+                <li>Skrížená je vždy len vtedy, keď si v dosahu kosti.</li>
+                <li>Dosahy (polomer):</li>
+                <ul>
+                    <li>Zistí kosť: 12 m</li>
+                    <li>Skrížená pri pohľade na kosť: 10 m</li>
+                    <li>Vždy skrížená: 7 m</li>
+                    <hr>
+                    <li><i>Loviaci duch: 22 m</i></li>
+                </ul>
+            </ul><br>
+            Kosť zistená
+            <div class="img_center">
+                
+            </div>
+            Pri kosti / pozeráš sa na ňu
+            <div class="img_center">
+                
+            </div>
+            <hr>
+            <h4>Úroveň 2</h4>
+            <ul>
+                <li>Ukazuje, či je kosť na inom poschodí.</li>
+                <li>Musíš stáť.</li>
+                <li>V tej istej miestnosti ako kosť je vždy skrížená.</li>
+                <li>Dosahy (polomer):</li>
+                <ul>
+                    <li>Zistí kosť: 19 m</li>
+                    <li>Skrížená pri pohľade na kosť: 15 m</li>
+                    <li>Vždy skrížená: 4 m</li>
+                    <hr>
+                    <li><i>Loviaci duch: 34 m</i></li>
+                </ul>
+            </ul><br>
+            Kosť zistená
+            <div class="img_center">
+                
+            </div>
+            Na inom poschodí
+            <div class="img_center">
+                
+            </div>
+            Pri kosti / pozeráš sa na ňu
+            <div class="img_center">
+                
+            </div>
+            <hr>
+            <h4>Úroveň 3</h4>
+            <ul>
+                <li>Ukazuje, či je kosť na inom poschodí.</li>
+                <li>Môžeš pri tom chodiť.</li>
+                <li>Skrížená je vždy len vtedy, keď si v dosahu kosti.</li>
+                <li>Dosahy (polomer):</li>
+                <ul>
+                    <li>Zistí kosť: 25 m</li>
+                    <li>Skrížená pri pohľade na kosť: 20 m</li>
+                    <li>Vždy skrížená: 2 m</li>
+                    <hr>
+                    <li><i>Loviaci duch: 45 m</i></li>
+                </ul>
+            </ul><br>
+            Kosť zistená
+            <div class="img_center">
+                
+            </div>
+            Na inom poschodí
+            <div class="img_center">
+                
+            </div>
+            Pri kosti / pozeráš sa na ňu
+            <div class="img_center">
+                
+            </div>
+        </div>
+        
+    </div>
+    <div id="wiki-photo-camera" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Fotoaparát</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            Fotíš ním paranormálne veci a udalosti. Namier na to, čo chceš odfotiť, a stlač tlačidlo použitia (úrovne 2 a 3 majú displej, takže sa mieri ľahšie).
+            <br><br>
+            Kým denník nie je plný, fotku si pozrieš v jeho časti s médiami.
+            <br><br>
+            Niektoré fotky majú vyššiu hodnotu než iné.
+            <br>
+            <hr>
+            <b>Úroveň 1</b>
+            <div class="img_center">
+                
+            </div>
+            <hr>
+            <b>Úroveň 2</b>
+            <div class="img_center">
+                
+            </div>
+            <hr>
+            <b>Úroveň 3</b>
+            <div class="img_center">
+                
+            </div>
+        </div>
+        
+    </div>
+    <div id="wiki-spirit-box" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Spirit Box</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div id="wiki-spirit-box-use" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Ako používať Spirit Box</div></div>
+        <div class="wiki_details" style="height:0px;display:none">
+            <div id="wiki-spirit-box-use-t1" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Úroveň 1</div></div>
+            <div class="wiki_details" style="height:0px;display:none">
+                <div class="text">
+                    <b>Kontrolka mikrofónu:</b>
+                    Keď ťa hra počuje, svieti vpravo dole pri ikone mikrofónu bielo-modré svetlo.
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>Bez odpovede:</b>
+                    Keď hra rozpozná platnú otázku, ale duch neodpovie, svieti svetlo vpravo od ikony ducha načerveno.
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>Odpoveď (dôkaz):</b>
+                    Keď duch odpovie, svetlo vpravo od ikony ducha svieti nabielo.
+                    <div class="img_center">
+                        
+                    </div>
+                </div>
+                
+            </div>
+            <div id="wiki-spirit-box-use-t2" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Úroveň 2</div></div>
+            <div class="wiki_details" style="height:0px;display:none">
+                <div class="text">
+                    <b>Kontrolka mikrofónu:</b>
+                    Keď ťa hra počuje, objaví sa vľavo hore ikona mikrofónu.
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>Bez odpovede:</b>
+                    Ikona X vpravo dole: platná otázka, ale bez odpovede.
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>Odpoveď (dôkaz):</b>
+                    Ikona ducha vpravo dole: duch odpovedal.
+                    <div class="img_center">
+                        
+                    </div>
+                </div>
+                
+            </div>
+            <div id="wiki-spirit-box-use-t3" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9492;</div> Úroveň 3</div></div>
+            <div class="wiki_details" style="height:0px;display:none">
+                <div class="text">
+                    <b>Kontrolka mikrofónu:</b>
+                    Keď ťa hra počuje, svieti nabielo svetlo pod nápisom „Mic Input“.
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>Bez odpovede:</b>
+                    Rad svetiel pod „Response“ svieti načerveno: platná otázka, ale bez odpovede.
+                    <div class="img_center">
+                        
+                    </div>
+                    <hr>
+                    <b>Odpoveď (dôkaz):</b>
+                    Rad svetiel pod „Response“ svieti nabielo: duch odpovedal.
+                    <div class="img_center">
+                        
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        <div id="wiki-spirit-box-aggression" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Otázky na agresivitu</div></div>
+        <div class="wiki_details" style="height:0px;display:none">
+            <div class="text">
+                <p>Na tieto otázky príde náhodná „agresívna“ odpoveď (pýtaj sa po anglicky):</p>
+                <ul>
+                    <li>„Are you friendly?“ (si priateľský)</li>
+                    <li>„What do you want?“ (čo chceš)</li>
+                    <li>„Why are you here?“ (prečo si tu)</li>
+                    <li>„Do you want to hurt us?“ (chceš nám ublížiť)</li>
+                    <li>„Should we leave?“ (máme odísť)</li>
+                </ul>
+                <p>Príklady odpovedí (znejú po anglicky):</p>
+                <ul>
+                    <li><i>"...getting <b>attacked</b> has left a..."</i></li>
+                    <li><i>"...an <b>attack</b> was..."</i></li>
+                    <li><i>"...in a tragic <b>death</b>..."</i></li>
+                    <li><i>"...person <b>died</b>, and..."</i></li>
+                    <li><i>"...act of <b>hate</b> reverberated..."</i></li>
+                    <li><i>"...possible <b>hate</b> crime..."</i></li>
+                    <li><i>"...left <b>hurt</b> after a destruct..."</i></li>
+                    <li><i>"...<b>injured</b> in a..."</i></li>
+                    <li><i>"...active <b>killing</b>..."</i></li>
+                    <li><i>"...tragic <b>killing</b>,a ..."</i></li>
+                </ul>
+            </div>
+            
+        </div>
+        <div id="wiki-spirit-box-location" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Otázky na polohu</div></div>
+        <div class="wiki_details" style="height:0px;display:none">
+            <div class="text">
+                <p>Týmito otázkami zistíš, ako blízko duch je a či je v tej istej miestnosti:</p>
+                <ul>
+                    <li>„Where are you?“ (kde si)</li>
+                    <li>„Are you close?“ (si blízko)</li>
+                    <li>„Give us a sign.“ (daj nám znamenie)</li>
+                    <li>„Are you here?“ (si tu)</li>
+                    <li>„Is anybody here?“ (je tu niekto)</li>
+                    <li>„What is your location?“ (kde si)</li>
+                </ul>
+                <p>Príklady odpovedí (znejú po anglicky):</p>
+                <ul>
+                    <li>Do 2 m:<br>
+                        - <i>"...a <b>close</b> encounter..."</i><br>
+                        - <i>"...were <b>close</b> to an abandoned..."</i><br>
+                        - <i>"...from <b>behind</b>, unsuspectingly..."</i><br>
+                        - <i>"...from <b>behind</b>, leaving..."</i>
+                    </li>
+                    <li>2 až 5 m (v tej istej miestnosti):<br>
+                        - <i>"...I was taken <b>away</b>, then..."</i><br>
+                        - <i>"...the <b>far</b>-reaching..."</i><br>
+                        - <i>"...found <b>far</b> from their home..."</i><br>
+                        - <i>"...<b>far</b> and wide..."</i>
+                </ul>
+            </div>
+            
+        </div>
+        <div id="wiki-spirit-box-age" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9492;</div> Otázky na vek</div></div>
+        <div class="wiki_details" style="height:0px;display:none">
+            <div class="text">
+                <p>Na tieto otázky príde vek (nesúvisí s výzorom ducha):</p>
+                <ul>
+                    <li>„How old are you?“ (koľko máš rokov)</li>
+                    <li>„Are you a child?“ (si dieťa)</li>
+                    <li>„Are you young?“ (si mladý)</li>
+                    <li>„Are you old?“ (si starý)</li>
+                </ul>
+                <p>Príklady odpovedí (znejú po anglicky):</p>
+                <ul>
+                    <li><i>"...an <b>elderly</b> individual..."</i></li>
+                    <li><i>"...an <b>elderly</b> victim..."</i></li>
+                    <li><i>"...an <b>elderly</b> resident..."</i></li>
+                    <li><i>"...of a <b>young</b> individual..."</i></li>
+                    <li><i>"...when a <b>young</b> assailant..."</i></li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+    <div id="wiki-sound-recorder" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9500;</div> Diktafón</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            Nahrávaš ním paranormálne zvuky. Tlačidlom použitia ho zapneš. Každá úroveň ukazuje, aký silný zvuk počuje. Keď je dosť silný (niekedy musíš bližšie), stlač a drž tlačidlo, kým nezmizne značka nahrávania. Vydarená nahrávka sa uloží do denníka.
+            <br><br>
+            Niektoré nahrávky majú vyššiu hodnotu než iné.
+            <br>
+            <hr>
+            <b>Úroveň 1</b>
+            <div class="img_center">
+                
+            </div>
+            <hr>
+            <b>Úroveň 2</b>
+            <div class="img_center">
+                
+            </div>
+            <hr>
+            <b>Úroveň 3</b>
+            <div class="img_center">
+                
+            </div>
+        </div>
+        
+    </div>
+    <div id="wiki-video-camera" class="wiki_title accordian" onclick="accordian(this)"><div class="wiki_subtitle"><div class="wiki_crumb">&#9492;</div> Videokamera</div></div>
+    <div class="wiki_details" style="height:0px;display:none">
+        <div class="text">
+            Hľadáš s ňou orby, slúži ako kamera pre monitory v dodávke a natáča videá.
+            <br><br>
+            Orby uvidíš v nočnom režime na displeji kamery alebo na monitore v dodávke (tlačidlom použitia prepínaš normálny a nočný režim).
+            <br><br>
+            Aby fungovala na diaľku, polož ju tlačidlom „položiť“ (alebo daj na statív). Potom sa na ňu pozeráš a ovládaš ju z dodávky.
+            <br><br>
+            Video natočíš tak, že namieriš na vec alebo bytosť. Keď sa to dá natočiť, objaví sa rámček s popisom. Potom stlač a drž tlačidlo, kým sa neukáže ikona uloženia. Video nájdeš v denníku.
+            <br><br>
+            Niektoré videá majú vyššiu hodnotu než iné.
+            <br>
+            <hr>
+            <b>Úroveň 1</b>
+            <div class="img_center">
+                
+            </div>
+            <hr>
+            <b>Úroveň 2</b>
+            <div class="img_center">
+                
+            </div>
+            <hr>
+            <b>Úroveň 3</b>
+            <div class="img_center">
+                
+            </div>
+        </div>
+        
+    </div>
+</div>
+
