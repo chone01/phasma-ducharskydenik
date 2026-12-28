@@ -155,3 +155,11 @@
     .ghost_speed .ms{font-size:10px}
     .ghost_speed > .footstep_los{flex:none}
 }
+
+/* počítač: rozbalení popisu na kartě */
+.rozbalit{position:absolute;left:calc(50% + 8px);top:6px;width:116px;height:19px;padding:0;font:11px/17px inherit;color:#ddd;cursor:pointer;z-index:5;white-space:nowrap;overflow:hidden;border-radius:6px;border:1px solid #14111c;background:radial-gradient(ellipse at 50% 0,#4d4660,#2a2538 75%)}
+.rozbalit:hover{color:#fff}
+@media screen and (min-width:601px){.ghost_behavior{padding-top:30px !important}}
+.ghost_card.rozbaleno{height:auto !important;max-height:none !important;grid-template-rows:45px 35px minmax(45px,auto) !important;align-self:flex-start}
+.ghost_card.rozbaleno .ghost_behavior{height:auto !important;max-height:none !important;overflow:visible !important}
+.ghost_card.rozbaleno .ghost_hunt_info{align-self:start;height:45px}

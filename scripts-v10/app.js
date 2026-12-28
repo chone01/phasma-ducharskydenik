@@ -54,7 +54,7 @@ async function loadAll(){
     const lang_ = getLang()
     setCookie("lang",lang_,90)
     lang = lang_
-    const get = u => fetch(u).then(r => { if(!r.ok) throw new Error(u); return r })
+    const get = u => fetch(u, {cache:"no-cache"}).then(r => { if(!r.ok) throw new Error(u); return r })
     const [ui,data,guide] = await Promise.all([
         get(`lang-v10/${lang_}/data.json`).then(r=>r.json()),
         get(`data/ghosts.${lang_}.json`).then(r=>r.json()),
@@ -191,3 +191,18 @@ if(!matchMedia("screen and (pointer: coarse) and (max-device-width: 600px)").mat
     const r = document.getElementById("reset"), u = document.getElementById("active-users")
     if(r && u) u.parentElement === document.getElementById("menu") ? u.before(r) : document.getElementById("menu").appendChild(r)
 }
+
+// počítač: tlačítko na rozbalení celého popisu na kartě
+document.addEventListener("click", e => {
+    const t = e.target.closest(".rozbalit"); if(!t) return
+    e.stopPropagation()
+    const open = t.closest(".ghost_card").classList.toggle("rozbaleno")
+    t.textContent = (open ? "▲ " : "▼ ") + (open ? (lang_data["{{show_less}}"] || "Sbalit") : (lang_data["{{show_more}}"] || "Zobrazit víc"))
+}, true)
+new MutationObserver(() => {
+    if(window.matchMedia("screen and (pointer: coarse) and (max-device-width: 600px)").matches) return
+    if(typeof lang_data === "undefined" || !lang_data || !lang_data["{{show_more}}"]) return
+    document.querySelectorAll(".ghost_card").forEach(c => {
+        if(!c.querySelector(".rozbalit")) c.insertAdjacentHTML("beforeend", `<button type="button" class="rozbalit">▼ ${lang_data["{{show_more}}"]}</button>`)
+    })
+}).observe(document.documentElement, {childList:true, subtree:true})
