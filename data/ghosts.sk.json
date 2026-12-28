@@ -40,19 +40,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Základná rýchlosť je 1,53 m/s, teda o niečo pomalšia ako bežný duch.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Keď ťa vidí, zrýchli na maximum už asi za 9 sekúnd. Ostatným to trvá 13 sekúnd.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Lov skončí, keď vlezie do tej istej skrýše, v ktorej ťa videl. Len to, že ťa videl sa schovať, nestačí.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Nechaj sa pri love vidieť a skry sa do skrine. Ak vlezie za tebou a lov hneď skončí, je to Aswang.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Vypočuj si kroky: začínajú pomalšie ako normálne a zrýchľujú nápadne prudko.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Zabil niekoho v skrini alebo v skrýši."
+     },
+     {
+      "type": "Behavior",
+      "data": "Kroky bez dohľadu majú bežných 1,7 m/s."
      }
     ]
    }
@@ -87,19 +113,60 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Na začiatku si vyberie jeden cieľ. Zmení ho, až keď niekto zomrie alebo cieľ odíde z hry.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pri hre jedného hráča je cieľom vždy ten hráč.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Často chodí za svojím cieľom aj mimo svojej miestnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Lov sa riadi len príčetnosťou cieľa, nie priemerom tímu.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Na parabolickom mikrofóne môže zakvíliť zvláštnym výkrikom. Počuje ho ktokoľvek.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Krucifix proti nej má väčší dosah.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Počúvaj parabolickým mikrofónom, či začuješ jej zvláštne kvílenie.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Cieľ má nízku príčetnosť a ostatní vysokú (alebo naopak). Sleduj, podľa koho začínajú lovy.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Duch má mužské meno, model alebo hlas."
+     },
+     {
+      "type": "Behavior",
+      "data": "Zabila hráča, ktorý nebol cieľom, a ďalej lovila rovnako."
      }
     ]
    }
@@ -134,19 +201,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Ďalej než 10 m od hráčov sa správa ako bežný duch: 1,7 m/s a zrýchľuje, keď ťa vidí.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Do 10 m rozhoduje len to, či sa hráč hýbe: pohyb 2,25 m/s, státie 1,2 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Pri hýbajúcom sa hráčovi môže loviť už od 65 %, pri stojacom až od 45 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Pri love do 10 m zastaň. Kroky spomalia asi na 1,2 m/s, po pohybe zrýchlia na 2,25 m/s.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "V bezpečnom úkryte sa striedavo pohni a zastav. Keď sa tempo krokov mení s tebou, je to Dayan.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Muž, alebo sa rýchlosť po zastavení nemení."
+     },
+     {
+      "type": "Behavior",
+      "data": "Stojíš blízko a kroky nie sú pomalšie."
      }
     ]
    }
@@ -181,19 +274,55 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Lov začína na 3 m/s, ak ste pred ním na nič nesiahli.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Spomaľuje ho zdvihnutie predmetu, vypínač, poistky, kohútik alebo spotrebič. Každá vec sa počíta len raz.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Každá takáto akcia uberie 0,1 m/s, najmenej na 0,4 m/s (po 26 akciách).",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Rýchlosť sa počas lovu nemení a po love sa vráti na 3 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Vaše vlastné vybavenie ani veci, ktoré hodí duch, sa nepočítajú.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Pred lovom pozbierajte a presuňte veľa rôznych vecí. Výrazne pomalší lov ukazuje na Deildegasta.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Jeden lov zaži hneď, pred ďalším prejdi dom a chyť 20 rôznych vecí. Druhý lov musí byť výrazne pomalší.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Zrýchľuje, keď ťa naháňa a vidí ťa."
+     },
+     {
+      "type": "Behavior",
+      "data": "Po chytení mnohých vecí je lov rovnako rýchly ako predtým."
      }
     ]
    }
@@ -228,19 +357,50 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Lovy prichádzajú skoro a často, aj na začiatku vyšetrovania.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Po kadidle môže znova loviť už za 60 sekúnd (bežný duch za 90).",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Medzi dvomi lovmi mu stačí kratšia pauza, asi 20 sekúnd namiesto 25.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Krucifix proti nemu má väčší dosah.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Po kadidle stopni čas. Lov už po 60 sekundách znamená Démona.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Maj krucifix v miestnosti a kadidlo po ruke. Lov nad 70 % alebo 60 s po kadidle ukazuje na Démona.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "S istotou ho nevylúčiš."
+     },
+     {
+      "type": "Behavior",
+      "data": "Dlho neloví ani s nízkou príčetnosťou. Samo o sebe to však nie je isté."
      }
     ]
    }
@@ -275,19 +435,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Ďaleko od teba beží 3 m/s, blízko pri tebe spomalí na 0,4 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Schovávať sa nemá zmysel, vždy príde priamo k tebe.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Na Spirit Box môže zblízka odpovedať ťažkým oddychovaním.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Pri love krúž okolo stola a sleduj, či pri tebe výrazne spomalí.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Zvuk ťažkého dychu v Spirit Boxe je istý dôkaz.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Loví nad 40 % príčetnosti bez prekliateho predmetu."
+     },
+     {
+      "type": "Behavior",
+      "data": "Stratil ťa alebo prešiel okolo tvojej skrýše."
      }
     ]
    }
@@ -322,19 +508,55 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Má tri stavy, ktoré sa točia dokola: normálny, rozzúrený, oslabený.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Normálny: 1,7 m/s. Soľ, kadidlo alebo krucifix ho rozzúria.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Rozzúrený: 1,96 m/s, loví od 60 %, kadidlo ho oslepí len na 4 s, krucifix má o 2 m menší dosah, soľ nechá nedotknutú.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Rozzúrený vydrží do konca lovu, potom prejde do oslabeného stavu.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Oslabený: 1,36 m/s, loví od 40 %, kadidlo ho oslepí na 6 s a krucifix má o 1 m väčší dosah.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Daj mu do cesty dve kôpky soli. Do prvej stúpi, rozzúri sa a cez druhú prejde bez stopy.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Po soli alebo kadidle porovnaj ďalšie lovy. Najprv rýchlejší, potom pomalší = Gallu.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Po ochranných pomôckach sa rýchlosť ani lovy nemenia."
+     },
+     {
+      "type": "Behavior",
+      "data": "Rýchlosť je po soli aj kadidle stále rovnaká."
      }
     ]
    }
@@ -369,19 +591,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Drží sa svojej miestnosti a takmer nikdy si nevyberie novú.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Málokedy odchádza na dlhé prechádzky.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "D.O.T.S. siluetu ukáže len na zázname kamery a len keď s ňou v miestnosti nikto nie je.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Postav kameru na D.O.T.S., odíď a sleduj z dodávky.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Siluetu v D.O.T.S. vidíš na monitore, ale nikdy vlastnými očami.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "D.O.T.S. si videl vlastnými očami."
+     },
+     {
+      "type": "Behavior",
+      "data": "Duch natrvalo zmenil miestnosť alebo si D.O.T.S. videl naživo."
      }
     ]
    }
@@ -416,19 +664,50 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Teplo: asi 1,4 m/s. Mráz: až 2,7 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Nezrýchľuje tým, že ťa vidí. Rozhoduje len teplota miestnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Sám nikdy nezapne poistky a častejšie ich vypína.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pri vypnutých poistkách mu pri love vidno dych z úst.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Vypni poistky a pri love hľadaj studený dych z jeho úst.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Prebehni z mrazivej miestnosti do teplej a počúvaj, či kroky spomalia.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Sám zapol poistky."
+     },
+     {
+      "type": "Behavior",
+      "data": "Rovnaká rýchlosť v teple aj v mraze."
      }
     ]
    }
@@ -463,19 +742,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Bežne 1,7 m/s. So zapnutými poistkami, s výhľadom na teba a ďalej než 3 m naskočí na 2,5 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Do 3 m od teba zase spomalí na bežnú rýchlosť.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "So zapnutými poistkami môže naraz ubrať 25 % príčetnosti hráčovi v okolí. Pri poistkách potom zostane EMF.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Nechaj poistky zapnuté a pri love sa ukáž na dlhej chodbe.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "EMF pri poistkovej skrini bez prepnutia poistiek spolu s náhlym poklesom príčetnosti.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Vypol poistky rukou."
+     },
+     {
+      "type": "Behavior",
+      "data": "Duch sám rukou vypol poistky (nešlo o preťaženie)."
      }
     ]
    }
@@ -510,12 +815,34 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Kroky počuje podľa toho, ako sa hýbeš: čupiačky do 10 m, chôdza do 15 m, šprint do 30 m.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Hlas a zapnutú elektroniku vníma na bežnú vzdialenosť.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Vidí ťa len do 5 m a len keď sa hýbeš. Keď stojíš úplne ticho, nenájde ťa.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Pri love stoj potichu bokom od dverí. Kormos prejde okolo, ak do teba nevrazí.",
+      "definitive": false
+     },
+     {
+      "type": "Behavior",
+      "data": "Pri love stoj bez pohnutia mimo jeho cesty. Prejde aj priamo okolo teba.",
       "definitive": false
      }
     ],
@@ -523,6 +850,10 @@
      {
       "type": "Behavior",
       "data": "Naháňa ťa pri evente alebo loví tichého hráča cez miestnosť."
+     },
+     {
+      "type": "Behavior",
+      "data": "Vydal sa za tebou, hoci si stál, mlčal a nemal nič zapnuté."
      }
     ]
    }
@@ -557,12 +888,34 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Vo svetle odchádza z miestnosti častejšie.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Radšej vypína svetlá a rozbíja žiarovky.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Svetlo, ktoré práve zasvietiš, vie hneď zase zhasnúť.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Zasvieť v miestnosti a sleduj, či svetlo hneď zhasne.",
+      "definitive": false
+     },
+     {
+      "type": "Behavior",
+      "data": "Opakovane zasvecuj. Zhasnutie hneď po zasvietení je silná stopa.",
       "definitive": false
      }
     ],
@@ -570,6 +923,10 @@
      {
       "type": "Behavior",
       "data": "Sám zasvietil svetlo."
+     },
+     {
+      "type": "Behavior",
+      "data": "Duch sám zasvietil svetlo. Televízor a počítač sa ako svetlo nerátajú."
      }
     ]
    }
@@ -604,12 +961,39 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Rýchlosť rastie od 1,5 do 2,25 m/s, ako tímu klesá príčetnosť.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Keď ťa pritom vidí, môže sa dostať až na 3,71 m/s, najviac zo všetkých duchov.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Prekliatie zo Spirit Boxu alebo z parabolického mikrofónu zrýchli stratu príčetnosti. Zrušia ho tabletky.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Kadidlo ho pri love oslepí asi na 7 sekúnd (ostatných na 5).",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Po odpovedi v Spirit Boxe sleduj, či príčetnosť padá rýchlejšie. Tabletky kliatbu zrušia.",
+      "definitive": false
+     },
+     {
+      "type": "Behavior",
+      "data": "Porovnaj lov pri vysokej a nízkej príčetnosti. Po liekoch sa má spomaliť.",
       "definitive": false
      }
     ],
@@ -617,6 +1001,10 @@
      {
       "type": "Behavior",
       "data": "Na nižšej obťažnosti neodpovedá v Spirit Boxe."
+     },
+     {
+      "type": "Behavior",
+      "data": "Rýchlosť sa s príčetnosťou vôbec nemení."
      }
     ]
    }
@@ -651,19 +1039,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Kroky a hlas pri love počuť len asi do 12 m (bežne 20 m).",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Na parabolickom mikrofóne ho počuť častejšie.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Pôsobí ticho, ale hlas pri love vydáva ako ostatní.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Porovnaj, kedy začne blikať baterka a kedy začuješ kroky. Kroky až tesne pri tebe = Myling.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Baterka už bliká, ale kroky počuješ až úplne zblízka.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Kroky počuť cez celý dom."
+     },
+     {
+      "type": "Behavior",
+      "data": "Kroky počuť v rovnakej chvíli, keď začne blikať baterka, alebo skôr."
      }
     ]
    }
@@ -698,19 +1112,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Odtlačky miznú rýchlejšie a asi v štvrtine prípadov nenechá žiadne.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Zvláštne odtlačky: šesť prstov (dvere, okná), dva prsty pri sebe (vypínač), päť prstov (klávesnica, mreže).",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pri dlhšom love na jedno preblesknutie zmení výzor.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Foť a prezeraj odtlačky: šesť prstov alebo zvláštny tvar ruky.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Akýkoľvek zvláštny odtlačok alebo zmena postavy počas lovu je istota.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Na Nightmare/Insanity chýba UV."
+     },
+     {
+      "type": "Behavior",
+      "data": "Na Nightmare a Insanity nie sú ani po dlhom hľadaní žiadne odtlačky (UV je pri Obake vždy)."
      }
     ]
    }
@@ -745,12 +1185,34 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Strieda pokojný a agresívny stav zhruba po dvoch minútach.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pokojný: pomalší (asi 1,45 m/s) a loví až s veľmi nízkou príčetnosťou.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Agresívny: rýchlejší (asi 1,96 m/s) a loví už od 65 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Spusti časovač Obambo na karte a sleduj, či sa aktivita a rýchlosť menia v cykloch.",
+      "definitive": false
+     },
+     {
+      "type": "Behavior",
+      "data": "Spusti časovač na karte a zapisuj si lovy. Rýchlosť sa má meniť s cyklom.",
       "definitive": false
      }
     ],
@@ -758,6 +1220,10 @@
      {
       "type": "Behavior",
       "data": "Loví nad 65 % bez prekliateho predmetu."
+     },
+     {
+      "type": "Behavior",
+      "data": "Niekoľko lovov v rôznych časoch má rovnakú rýchlosť."
      }
     ]
    }
@@ -792,12 +1258,39 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Ukazuje sa často a hýbe veľa vecami, hlavne keď sú ľudia v okolí.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pri love je viditeľný dlhšie ako ostatní.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Keď do teba narazí pri evente, uberie dvojnásobok príčetnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Nikdy neurobí event s obláčikom hmly.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Sleduj, ako dlho je pri love viditeľný oproti neviditeľnému.",
+      "definitive": false
+     },
+     {
+      "type": "Behavior",
+      "data": "Silná aktivita a pri love takmer stále viditeľný duch.",
       "definitive": false
      }
     ],
@@ -805,6 +1298,10 @@
      {
       "type": "Behavior",
       "data": "Urobil hmlový event (obláčik dymu)."
+     },
+     {
+      "type": "Behavior",
+      "data": "Videl si hmlový obláčik. Nepleť si ho so samotným syčivým zvukom."
      }
     ]
    }
@@ -839,19 +1336,50 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Bez ohňa loví od 60 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Plameň blízko neho funguje ako krucifix, ale zhasne.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Po každom treťom zhasnutom plameni sa pokúsi loviť, aj pri vyššej príčetnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Keď práve loviť nemôže (kadidlo, pauza medzi lovmi), lov odloží na neskôr.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Zapáľ v miestnosti sviečky a sleduj, či po tretej sfúknutej začne lov.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Zapáľ sviečky a počítaj sfúknutia. Lov hneď po treťom = Onryo.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Sám zapálil sviečku alebo krb."
+     },
+     {
+      "type": "Behavior",
+      "data": "Niekoľkokrát sfúkol tri plamene a nič sa nestalo ani neskôr."
      }
     ]
    }
@@ -886,19 +1414,50 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Pri love je medzi prebliknutiami neviditeľný dlhšie ako ostatní.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Občas sa vydá k náhodnému hráčovi.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Pozerať sa na jeho zjavenie uberá príčetnosť navyše.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Po odfotení zmizne a na fotke nie je, hoci sa fotka ráta ako duch.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Odfoť ho pri prejave. Ak na fotke nie je a fotka nie je rušená, je to Phantom.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Fotka je v denníku označená ako duch, ale duch na nej chýba.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Na čistej fotke ho vidno."
+     },
+     {
+      "type": "Behavior",
+      "data": "Na fotke bez rušenia ducha vidno."
      }
     ]
    }
@@ -933,19 +1492,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Hádže predmety častejšie a silnejšie ako ostatní.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pri love hádže veci takmer bez prestávky.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Vie hodiť celú kopu naraz. Za každú hodenú vec ti klesne príčetnosť.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Urob kopu drobných vecí a počkaj, kým ich rozhádže naraz.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Kopa vecí sa naraz rozletí do strán.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Loví pri kope vecí a nič nehodí."
+     },
+     {
+      "type": "Behavior",
+      "data": "Lov prebehol pri kope vecí a takmer nič sa nepohlo."
      }
     ]
    }
@@ -980,19 +1565,50 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Bežne 1,7 m/s, pri zapnutej elektronike 2,5 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Ráta sa vybavenie, ktoré držíš, aj to, čo leží na zemi.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Pri elektronike môže loviť už od 65 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Elektroniku ruší na väčšiu vzdialenosť (asi 15 m namiesto 10 m).",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Nechajte na chodbe zapnuté prístroje a počúvaj, či pri nich zrýchli.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Kroky pri prístrojoch zrýchlia a za nimi zase spomalia.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Pri bežiacich prístrojoch nezrýchli."
+     },
+     {
+      "type": "Behavior",
+      "data": "Prešiel okolo zapnutých prístrojov rovnakým tempom (bez výhľadu na hráča)."
      }
     ]
    }
@@ -1027,19 +1643,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Kým o nikom nevie, ide len 1 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Keď ťa uvidí alebo začuje, beží 3 m/s na miesto, kde ťa zistil, a potom pomaly spomaľuje.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Zistí ťa zrakom, hlasom aj zapnutou elektronikou. Vypni ju a buď ticho.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Skry sa a počúvaj: pomalé kroky, ktoré sa po objavení hráča prudko zrýchlia.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Veľmi pomalé kroky, ktoré sa náhle zmenia na šprint.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Chodí normálne, aj keď nikoho nenašiel."
+     },
+     {
+      "type": "Behavior",
+      "data": "Keď o tebe nevie, chodí normálnou rýchlosťou."
      }
     ]
    }
@@ -1074,12 +1716,34 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "S hráčom v miestnosti nerobí interakcie s EMF a nezačne lov.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Platí to pre každú miestnosť, nielen pre jeho obľúbenú.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Ukazuje sa skôr ako tieň než v plnej podobe.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Ostaň v jeho miestnosti s nízkou príčetnosťou a sleduj, či tam lov nikdy nezačne.",
+      "definitive": false
+     },
+     {
+      "type": "Behavior",
+      "data": "Zostaňte v miestnosti: ticho. Odídete: aktivita sa vráti.",
       "definitive": false
      }
     ],
@@ -1087,6 +1751,10 @@
      {
       "type": "Behavior",
       "data": "Začal lov, keď v miestnosti stál hráč."
+     },
+     {
+      "type": "Behavior",
+      "data": "Niečo urobil priamo pred tebou v tej istej miestnosti."
      }
     ]
    }
@@ -1121,19 +1789,40 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Správa sa úplne obyčajne, spoznáš ho hlavne vylúčením.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Po kadidle v jeho blízkosti nesmie loviť 180 sekúnd (bežný duch 90).",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Pri nízkej príčetnosti ho vydymi a stopni čas. Žiadny lov do 3 minút ukazuje na Spirita.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Vydymi ho, stopni 3 minúty a skontroluj, že medzitým nelovil ani pri nízkej príčetnosti. Zopakuj to.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Lovil za 90 až 180 sekúnd po kadidle."
+     },
+     {
+      "type": "Behavior",
+      "data": "Lovil skôr než 180 sekúnd po kadidle, ktoré ho zasiahlo."
      }
     ]
    }
@@ -1168,19 +1857,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Mladý je veľmi aktívny a rýchly (2,75 m/s), starý pomalý (1 m/s) a lenivý.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Nezrýchľuje, keď ťa vidí.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Starne, keď sú hráči pri ňom. Hranica pre lov postupne klesá zo 75 % na 15 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Ostávajte pri ňom a porovnajte lovy: ďalší bude pomalší. Spýtaj sa na vek Ouija doskou dvakrát.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Spýtaj sa na vek Ouija doskou na začiatku a po čase znova. Vyššie číslo = Thaye.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Zrýchľuje, keď ťa naháňa a vidí."
+     },
+     {
+      "type": "Behavior",
+      "data": "Neskoršie lovy sú rovnako rýchle alebo rýchlejšie."
      }
     ]
    }
@@ -1215,19 +1930,40 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Kopíruje správanie aj schopnosti iného ducha a časom ho môže vymeniť.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Orby má vždy navyše, aj keď v obtiažnosti chýbajú iné dôkazy. Jeho tri pravé dôkazy sú Spirit Box, UV a mráz.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Hľadaj Orby ako štvrtý dôkaz a správanie, ktoré sa medzi lovmi mení.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Našiel si o jeden dôkaz viac, než dovoľuje obtiažnosť, a jeden z nich sú Orby.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Máš D.O.T.S., EMF 5 alebo zápis do knihy."
+     },
+     {
+      "type": "Behavior",
+      "data": "V miestnosti ducha po dôkladnej kontrole kamerou nie sú žiadne Orby."
      }
     ]
    }
@@ -1262,12 +1998,34 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Je to jeden duch, ale interaguje na dvoch miestach: bližšie aj ďalej od svojej miestnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Lov má rýchlosť buď 1,5 m/s, alebo 1,9 m/s.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Lov sa môže začať na ktoromkoľvek z oboch miest, takže začína aj ďaleko od jeho miestnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Porovnaj rýchlosť krokov počas viacerých lovov a sleduj dve interakcie do 2 sekúnd.",
+      "definitive": false
+     },
+     {
+      "type": "Behavior",
+      "data": "Dva lovy s dvomi rôznymi rýchlosťami: jeden trochu pomalý, druhý trochu rýchly.",
       "definitive": false
      }
     ],
@@ -1275,6 +2033,10 @@
      {
       "type": "Behavior",
       "data": "S istotou ich nevylúčiš, porovnávaj lovy."
+     },
+     {
+      "type": "Behavior",
+      "data": "Všetky lovy majú presne bežných 1,7 m/s."
      }
     ]
    }
@@ -1309,19 +2071,40 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Do soli nikdy nestúpi, takže po nej nezanechá UV stopy.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Vie sa preniesť k hráčovi. Na tom mieste potom zachytíš EMF, hoci tam predtým nebol.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Nasyp súvislú čiaru soli cez dvere a daj tam pohybový senzor. Senzor hlási a soľ je nedotknutá = Wraith. Pozor na rozzúreného Gallu.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "EMF pri hráčovi ďaleko od miestnosti ducha a nedotknutá soľ tam, kade preukázateľne prešiel.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "V soli sú stopy."
+     },
+     {
+      "type": "Behavior",
+      "data": "Soľ je rozšliapnutá."
      }
     ]
    }
@@ -1356,19 +2139,45 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Rozprávanie v jeho blízkosti ho dráždi.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Keď sa pri ňom rozpráva, môže loviť už od 80 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pri love počuje hlas a vníma elektroniku len asi do 2,5 m.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Skry sa o kus ďalej a rozprávaj. Ak ťa nepočuje, ukazuje to na Yokaia.",
       "definitive": true
+     },
+     {
+      "type": "Behavior",
+      "data": "Pri love rozprávaj z úkrytu asi 4 m od neho. Keď prejde ďalej, ukazuje to na Yokaia.",
+      "definitive": false
      }
     ],
     "elimination_tests": [
      {
       "type": "Behavior",
       "data": "Nájde skrytého hráča po hlase cez miestnosť."
+     },
+     {
+      "type": "Behavior",
+      "data": "Zamieril k tebe po hlase z väčšej diaľky."
      }
     ]
    }
@@ -1403,12 +2212,34 @@
       "is_0_evi": true
      }
     ],
-    "behaviors": [],
-    "abilities": [],
+    "behaviors": [
+     {
+      "data": "Rád hýbe dverami.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "abilities": [
+     {
+      "data": "Vie jedným pohybom úplne zavrieť dvere a pritom ubrať asi 15 % príčetnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Kadidlo v jeho miestnosti ho tam na čas zadrží, neodchádza.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
     "confirmation_tests": [
      {
       "type": "Behavior",
       "data": "Sleduj dvere: pri love ich otvára a zatvára.",
+      "definitive": false
+     },
+     {
+      "type": "Behavior",
+      "data": "Dvere sa samy zabuchnú bez lovu a eventu a príčetnosť skočí dole.",
       "definitive": false
      }
     ],
@@ -1416,6 +2247,10 @@
      {
       "type": "Behavior",
       "data": "Mimo lovu pohne dverami len kúsok."
+     },
+     {
+      "type": "Behavior",
+      "data": "Po vydymení miestnosti z nej hneď odišiel."
      }
     ]
    }
