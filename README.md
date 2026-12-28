@@ -1,6 +1,6 @@
 # Duchařský deník – Phasmophobia tahák CZ/SK
 
-Web: https://chone01.github.io/Phasma-ducharskydenik/
+Web: https://chone01.github.io/phasma-ducharskydenik/
 
 Český a slovenský tahák na duchy: filtr podle důkazů, rychlosti a příčetnosti, testy duchů, časovače, měřič kroků a rychlost ducha 50–150 %. Funguje na počítači i na telefonu.
 
