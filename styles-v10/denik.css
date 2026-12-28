@@ -1,0 +1,157 @@
+/* doplňky Duchařského deníku */
+.denik-label{margin:8px 0 4px;text-align:center}
+.seg{display:flex;justify-content:center;gap:4px;margin-bottom:6px}
+.seg-btn{height:26px;min-width:38px;padding:0 6px;border-radius:6px;cursor:pointer;color:#ddd;font:600 11px system-ui,sans-serif;border:1px solid #0d0d0f;box-shadow:inset 0 0 0 1px #3c3c44;background:radial-gradient(ellipse at 50% 50%,#3a3a42,#1c1c22)}
+.size-btn{min-width:54px}
+.seg-btn.on{color:#fff;box-shadow:inset 0 0 0 1px #d6d38a;background:radial-gradient(ellipse at 50% 50%,#77744a,#35341f)}
+.denik-lang{text-align:center;margin:6px 0 10px}
+.copyright.credit{font-size:9px;line-height:1.5;padding:6px 8px;cursor:default;height:auto}
+.copyright.credit a{color:#bbb}
+#page-loading{position:fixed;inset:0;z-index:99999;background:#000;display:flex;align-items:center;justify-content:center;color:#ccc;font:16px system-ui,sans-serif}
+
+/* počítač: levý panel se vejde celý */
+@media screen and (pointer: fine), screen and (min-device-width: 601px){
+    #ghost_speed_seg .seg-btn{min-width:0;flex:1;padding:0}
+    #ghost_speed_seg{margin:0 6px 6px;gap:2px}
+}
+
+/* telefon */
+@media screen and (pointer: coarse) and (max-device-width: 600px){
+    #settings_tab,#wiki_tab{width:30px;right:-36px;border-width:2px 2px 2px 0;border-radius:0 12px 12px 0;padding:3px}
+    #settings_tab{height:40px;top:8px;font-size:18px}
+    #settings_tab img{width:20px}
+    #wiki_tab{height:100px;font-size:15px;top:auto;bottom:90px}
+    #menu_tab{width:150px;height:40px;top:-40px;left:calc(50% - 75px);font-size:15px;border-width:2px 2px 0;border-radius:16px 16px 0 0}
+    #menu{top:calc(100dvh - 8px)}
+    .cards{padding:0 0 60px 0}
+    .tap_info{font-size:12px;width:100%;padding:0 40px}
+    .cards button{font-size:13px;height:32px;width:130px;padding:0;margin:4px;white-space:nowrap}
+    .ghost_card{width:calc(100% - 16px);grid-template-columns:50% 50%;border-radius:14px;margin:4px 0;padding-top:0;grid-template-rows:auto auto auto auto 44px !important;transform:none !important;opacity:1}
+    .ghost_name{grid-column:1/3;font-size:22px;letter-spacing:2px;padding:8px 0 2px;margin:0;text-align:center}
+    .ghost_evidence{grid-column:1/3;grid-row:2;justify-content:center;margin:0;padding:2px 0 6px;gap:18px}
+    .ghost_evidence_item img{height:24px;padding:0}
+    .ghost_hunt_info{grid-row:4;margin:6px 0 0;grid-template-columns:30% 70%;height:auto !important;box-shadow:none}
+    .ghost_info_lock{height:auto !important}
+    .ghost_hunt,.ghost_speed{height:auto;min-height:44px;font-size:17px}
+    .ghost_hunt img,.ghost_speed img{height:20px}
+    .ghost_hunt_alt{font-size:12px}
+    .ghost_speed{flex-wrap:wrap;gap:6px}
+    .ghost_speed .ms{font-size:11px}
+    .ghost_speed_values{letter-spacing:0}
+    .ghost_speed .sound{display:inline-block;padding:4px 6px;font-size:18px}
+    .ghost_behavior{grid-row:3;border-radius:0;font-size:14px}
+    .ghost_behavior_item{font-size:14px;line-height:21px;margin:0 12px 10px;width:calc(100% - 24px)}
+    .ghost_behavior_item .dtitle{font-size:12px;padding-top:4px}
+    .ghost_behavior_item .ddash{margin-bottom:6px}
+    .ghost_evidence_internal{font-size:13px;margin:8px 0 4px;justify-content:space-evenly}
+    .ghost_evidence_internal .ghost_evidence_item{gap:4px}
+    .ghost_evidence_internal .ghost_evidence_item img{height:18px}
+    .ghost_tests_button{font-size:14px;margin:4px 0 -2px;width:calc(100% - 12px);opacity:.7}
+    .ghost_clear{grid-row:5;grid-column:2;height:44px;border-radius:14px 0 14px 0}
+    .ghost_expand{grid-row:5;grid-column:1;height:44px;font-size:14px}
+    .card_icon{width:26px;padding:6px}
+    .ghost_extra{font-size:13px}
+}
+@media screen and (pointer: coarse) and (max-device-width: 600px){
+    .cards .tap_info, .cards .tap_info *{font-size:12px !important;line-height:17px}
+    .cards .tap_info{width:100% !important;margin:6px 0 !important;padding:0 44px !important}
+    .cards .expandall, .cards .collapseall, .cards [onclick*="expandAll"], .cards [onclick*="collapseAll"]{font-size:13px !important;height:32px !important;width:140px !important;padding:0 !important;margin:4px !important;line-height:32px !important;white-space:nowrap;text-align:center}
+    #wiki_tab{bottom:auto;top:56px}
+    #menu_tab{width:120px;left:calc(50% - 60px)}
+}
+
+#autor-credit{width:100%;order:9999;text-align:center;color:#aaa;font:12px/1.6 system-ui,sans-serif;padding:14px 10px 24px}
+#autor-credit a{color:#d6d38a}
+
+/* telefon: spodní menu jako jeden přehledný posuvný panel */
+@media screen and (pointer: coarse) and (max-device-width: 600px){
+    .menu{display:flex !important;flex-direction:column;gap:8px}
+    #menu > *{flex:none}
+    #menu_tab{position:absolute}
+    .menu{overflow:visible}
+    .tools-filter-buttons{gap:0}
+    .filter_tool_button{font-size:18px;margin:0;height:38px;border-radius:12px 12px 0 0}
+    #filter-content,#tools-content{flex:1 1 0 !important;min-height:0;overflow-y:auto;overflow-x:hidden;width:100%}
+    #filter-content:not([style*="none"]){display:flex !important;flex-direction:column;gap:6px}
+    #filter-content > *{flex:none;width:100%}
+    .menu .evidence_title,.menu .speed_title,.menu .hunt_sanity_title{font-size:17px;margin:4px 0 0;padding:0;text-align:center}
+    .menu .difficulty_holder{position:static}
+    .menu select{font-size:15px;height:36px;border-radius:10px;padding:0 8px;width:100%}
+    .menu .evidence,.menu .speed,.menu .hunt_sanity{display:grid !important;grid-template-columns:1fr 1fr;gap:4px;height:auto;padding:6px;border-radius:12px;width:100%}
+    .menu .tricheck{display:flex;align-items:center;gap:8px;margin:0;padding:4px 2px;font-size:14px;letter-spacing:0;height:34px;width:100%;text-align:left}
+    .menu .tricheck #checkbox{width:20px;height:20px;min-width:20px;border-width:2px;border-radius:5px;margin:0}
+    .menu .tricheck .label,.menu .tricheck .label-font-s{font-size:14px;letter-spacing:0;margin:0;padding:0;line-height:16px}
+    .menu .hunt_sanity_num{font-size:11px}
+    .menu .monkey-paw-select,.menu .blood-moon-icon,.menu #game_mode img{width:20px;height:20px}
+    .menu .denik-label{font-size:14px;margin:2px 0}
+    .menu .seg{margin:0 0 4px}
+    .menu .seg-btn{height:32px;min-width:52px;font-size:12px}
+    .menu #reset{font-size:16px;height:36px;width:150px;padding:0;margin:0 auto;border-radius:10px}
+    .menu #active-users{display:block;font-size:11px;padding:0;text-align:center}
+    .menu #active-users *{font-size:11px}
+    .menu .copyright.credit{display:none}
+    #filter-content .copyright.credit{display:block}
+}
+@media screen and (pointer: coarse) and (max-device-width: 600px){
+    #wiki_box #wiki_tab,#settings_box #settings_tab{z-index:900}
+    #wiki_box,#settings_box{z-index:900}
+    #control_hints{font-size:12px;line-height:18px;padding:8px 44px 0;opacity:.55}
+    .all_control{margin:8px 0;font-size:13px;justify-content:center;gap:8px;padding:0 40px}
+    .all_control #expand_all,.all_control #collapse_all{height:34px;width:140px;padding:0;border-radius:10px;white-space:nowrap}
+}
+@media screen and (pointer: coarse) and (max-device-width: 600px){
+    /* nástroje, nápovědy a nastavení: stejné rozložení, jen rozumně zmenšené */
+    .menu #tools-content:not([style*="none"]){display:flex !important;flex-direction:column;gap:6px}
+    #tools-content > *{zoom:.5;width:100%;flex:none}
+    .side-menu .moving_content > *{zoom:.52}
+    .side-menu .moving_content .info_block{max-height:none}
+    .ghost_hunt_values{flex-wrap:wrap;justify-content:center;gap:0}
+    .ghost_hunt_alt{margin:0 2px}
+    .ghost_hunt{overflow:hidden}
+    .ghost_hunt img{height:18px}
+}
+
+#tel-bar{display:none}
+@media screen and (pointer: coarse) and (max-device-width: 600px){
+    #tel-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:2000;justify-content:center;gap:6px;padding:8px 4px calc(8px + env(safe-area-inset-bottom));background:#1c1c24;border-top:1px solid #000}
+    #tel-bar button{width:88px;height:40px;border-radius:10px;color:#ddd;font:600 13px system-ui,sans-serif;padding:0;white-space:nowrap;border:1px solid #0b0b0e;box-shadow:inset 0 0 0 1px #41414c;background:radial-gradient(ellipse at 50% 0,#44445200,#44445266),radial-gradient(ellipse at 50% 50%,#383844,#20202a)}
+    #tel-bar button.on{color:#fff;box-shadow:inset 0 0 0 1px #d6d38a;background:radial-gradient(ellipse at 50% 50%,#77744a,#35341f)}
+    /* plovoucí záložky nahrazuje lišta */
+    #menu_tab,#settings_box #settings_tab,#wiki_box #wiki_tab,.tools-filter-buttons{display:none !important}
+    .cards{padding:0 0 76px 0}
+    #control_hints,.all_control{padding-left:8px;padding-right:8px}
+    .menu{height:calc(100dvh - 64px - 25vh) !important;margin-bottom:0 !important;border-radius:18px 18px 0 0;padding-bottom:4px}
+    .side-menu{height:calc(100dvh - 58px - env(safe-area-inset-bottom)) !important}
+    .side-menu .moving_content{height:100% !important;box-sizing:border-box}
+    .side-menu .title_note{display:none}
+    .side-menu .wiki_title{padding-right:56px}
+}
+@media screen and (pointer: coarse) and (max-device-width: 600px){
+    .ghost_hunt_info{grid-template-columns:34% 66%;overflow:visible}
+    .ghost_speed{padding:6px 4px;row-gap:2px}
+    .ghost_speed_values{max-width:200px;text-align:center}
+    .ghost_hunt img{height:16px;padding-right:3px}
+    #tools-content #tap{display:flex;align-items:center;justify-content:space-between;height:120px;width:96%;margin:8px auto;padding:0 28px;border-radius:24px;line-height:1.3}
+    #tools-content #tap #input_bpm,#tools-content #tap #input_speed{position:static;font-size:28px;width:110px;margin:0}
+    #tools-content #tap .tap_info{font-size:36px;width:auto;margin:0;padding:0;position:static}
+    .side-menu .wiki_title{padding-left:22px !important;padding-right:48px !important;font-size:30px}
+    #calibration_button,.side-menu button.calibrate,.side-menu [onclick*="alibrat"]{font-size:26px;padding:8px 20px;border-radius:10px}
+}
+@media screen and (pointer: coarse) and (max-device-width: 600px){
+    .side-menu #wiki-body .wiki_title{box-sizing:border-box;width:calc(100% - 24px) !important;margin-left:auto;margin-right:auto;padding:22px 48px 22px 6px !important}
+    .ghost_speed{font-size:15px}
+    .ghost_speed .sound{font-size:16px;padding:3px 3px}
+    .ghost_speed_values{max-width:none;flex:1;min-width:0;line-height:24px}
+    .ghost_speed{flex-wrap:nowrap}
+}
+@media screen and (pointer: fine), screen and (min-device-width: 601px){
+    #filter-content:not([style*="none"]){display:flex !important;flex-direction:column}
+    #filter-content > *{flex-shrink:0}
+}
+@media screen and (pointer: coarse) and (max-device-width: 600px){
+    .ghost_hunt_info{grid-template-columns:30% 70%}
+    .ghost_speed{font-size:14px;gap:3px}
+    .ghost_speed .sound{display:inline;font-size:13px;padding:2px 0}
+    .ghost_speed .ms{font-size:10px}
+    .ghost_speed > .footstep_los{flex:none}
+}

@@ -1,0 +1,1424 @@
+{
+ "version": "Hra 0.21.1 · december 2026",
+ "evidence": {
+  "EMF 5": "EMF 5",
+  "DOTs": "D.O.T.S.",
+  "Ultraviolet": "Odtlačky (UV)",
+  "Freezing": "Mrazivé teploty",
+  "Ghost Orbs": "Orby",
+  "Writing": "Zápis do knihy",
+  "Spirit Box": "Spirit Box"
+ },
+ "ghosts": [
+  {
+   "ghost": "Aswang",
+   "name": "Aswang",
+   "evidence": [
+    "Freezing",
+    "Writing",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.53,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Začína pomaly, ale po zbadaní zrýchľuje rýchlejšie než ostatní.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "V oficiálnom úkryte ťa nezabije.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Nechaj sa pri love vidieť a skry sa do skrine. Ak vlezie za tebou a lov hneď skončí, je to Aswang.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Zabil niekoho v skrini alebo v skrýši."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Banshee",
+   "name": "Banshee",
+   "evidence": [
+    "Ghost Orbs",
+    "Ultraviolet",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Je to vždy žena.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Loví jedného vybraného hráča a riadi sa jeho príčetnosťou.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Počúvaj parabolickým mikrofónom, či začuješ jej zvláštne kvílenie.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Duch má mužské meno, model alebo hlas."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Dayan",
+   "name": "Dayan",
+   "evidence": [
+    "EMF 5",
+    "Ghost Orbs",
+    "Spirit Box"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "45%",
+   "hunt_sanity_high": "65%",
+   "min_speed": 1.2,
+   "max_speed": 1.7,
+   "alt_speed": 2.25,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Keď sa v okolí hýbeš, zrýchli. Keď stojíš, spomalí.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Je to vždy žena.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Pri love do 10 m zastaň. Kroky spomalia asi na 1,2 m/s, po pohybe zrýchlia na 2,25 m/s.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Muž, alebo sa rýchlosť po zastavení nemení."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Deildegast",
+   "name": "Deildegast",
+   "evidence": [
+    "EMF 5",
+    "Writing",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 0.4,
+   "max_speed": 3.0,
+   "alt_speed": null,
+   "speed_is_range": 1,
+   "has_los": 0,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Na začiatku je veľmi rýchly, s každou presunutou vecou spomaľuje.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Po love sa rýchlosť vráti na plnú.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Pred lovom pozbierajte a presuňte veľa rôznych vecí. Výrazne pomalší lov ukazuje na Deildegasta.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Zrýchľuje, keď ťa naháňa a vidí ťa."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Demon",
+   "name": "Demon",
+   "evidence": [
+    "Freezing",
+    "Writing",
+    "Ultraviolet"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "70%",
+   "hunt_sanity_low": "70%",
+   "hunt_sanity_high": "70%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Najagresívnejší duch, loví už od 70 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Výnimočne môže loviť pri akejkoľvek príčetnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Po kadidle stopni čas. Lov už po 60 sekundách znamená Démona.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "S istotou ho nevylúčiš."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Deogen",
+   "name": "Deogen",
+   "evidence": [
+    "Spirit Box",
+    "Writing",
+    "DOTs"
+   ],
+   "nightmare_evidence": "Spirit Box",
+   "hunt_sanity": "40%",
+   "hunt_sanity_low": "40%",
+   "hunt_sanity_high": "40%",
+   "min_speed": 0.4,
+   "max_speed": 3.0,
+   "alt_speed": null,
+   "speed_is_range": 1,
+   "has_los": 0,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Vždy vie, kde si. Neschováš sa.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Zdiaľky sa rúti, zblízka sa vlečie.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Pri love krúž okolo stola a sleduj, či pri tebe výrazne spomalí.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Loví nad 40 % príčetnosti bez prekliateho predmetu."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Gallu",
+   "name": "Gallu",
+   "evidence": [
+    "EMF 5",
+    "Spirit Box",
+    "Ultraviolet"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "40%",
+   "hunt_sanity_high": "60%",
+   "min_speed": 1.36,
+   "max_speed": 1.7,
+   "alt_speed": 1.96,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Soľ, kadidlo alebo krucifix ho rozzúria.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Potom sa vyčerpá a je slabší.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Daj mu do cesty dve kôpky soli. Do prvej stúpi, rozzúri sa a cez druhú prejde bez stopy.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Po ochranných pomôckach sa rýchlosť ani lovy nemenia."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Goryo",
+   "name": "Goryo",
+   "evidence": [
+    "EMF 5",
+    "Ultraviolet",
+    "DOTs"
+   ],
+   "nightmare_evidence": "DOTs",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "D.O.T.S. vidno len cez kameru a keď pri tom nikto nie je.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Málokedy chodí ďaleko od svojej miestnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Postav kameru na D.O.T.S., odíď a sleduj z dodávky.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "D.O.T.S. si videl vlastnými očami."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Hantu",
+   "name": "Hantu",
+   "evidence": [
+    "Ghost Orbs",
+    "Freezing",
+    "Ultraviolet"
+   ],
+   "nightmare_evidence": "Freezing",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.4,
+   "max_speed": 2.7,
+   "alt_speed": null,
+   "speed_is_range": 1,
+   "has_los": 0,
+   "wiki": {
+    "tells": [
+     {
+      "data": "V chlade je rýchlejší, v teple pomalší.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pri vypnutých poistkách mu pri love vidno dych.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Vypni poistky a pri love hľadaj studený dych z jeho úst.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Sám zapol poistky."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Jinn",
+   "name": "Jinn",
+   "evidence": [
+    "EMF 5",
+    "Freezing",
+    "Ultraviolet"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": 2.5,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "So zapnutými poistkami zrýchli, keď ťa vidí z diaľky.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Nikdy sám nevypne poistky.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Nechaj poistky zapnuté a pri love sa ukáž na dlhej chodbe.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Vypol poistky rukou."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Kormos",
+   "name": "Kormos",
+   "evidence": [
+    "Ghost Orbs",
+    "Spirit Box",
+    "Ultraviolet"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "70%",
+   "min_speed": 1.7,
+   "max_speed": 2.2,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Takmer nevidí, ale počuje kroky na veľkú diaľku.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Loví hlavne toho, kto šprintuje.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Pri love stoj potichu bokom od dverí. Kormos prejde okolo, ak do teba nevrazí.",
+      "definitive": false
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Naháňa ťa pri evente alebo loví tichého hráča cez miestnosť."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Mare",
+   "name": "Mare",
+   "evidence": [
+    "Ghost Orbs",
+    "Spirit Box",
+    "Writing"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "60%",
+   "hunt_sanity_low": "40%",
+   "hunt_sanity_high": "60%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Neznáša svetlo: v tme loví od 60 %, na svetle od 40 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Svetlá zhasína, nikdy nerozsvieti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Zasvieť v miestnosti a sleduj, či svetlo hneď zhasne.",
+      "definitive": false
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Sám zasvietil svetlo."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Moroi",
+   "name": "Moroi",
+   "evidence": [
+    "Spirit Box",
+    "Writing",
+    "Freezing"
+   ],
+   "nightmare_evidence": "Spirit Box",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.5,
+   "max_speed": 2.25,
+   "alt_speed": null,
+   "speed_is_range": 1,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Čím nižšia príčetnosť, tým je rýchlejší.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Odpoveďou na Spirit Box ťa prekľaje; kadidlo ho oslepí na dlhšie.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Po odpovedi v Spirit Boxe sleduj, či príčetnosť padá rýchlejšie. Tabletky kliatbu zrušia.",
+      "definitive": false
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Na nižšej obťažnosti neodpovedá v Spirit Boxe."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Myling",
+   "name": "Myling",
+   "evidence": [
+    "EMF 5",
+    "Writing",
+    "Ultraviolet"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Pri love je tichý, kroky počuť len asi do 12 m.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Na parabolickom mikrofóne vydáva zvuky častejšie.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Porovnaj, kedy začne blikať baterka a kedy začuješ kroky. Kroky až tesne pri tebe = Myling.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Kroky počuť cez celý dom."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Obake",
+   "name": "Obake",
+   "evidence": [
+    "EMF 5",
+    "Ghost Orbs",
+    "Ultraviolet"
+   ],
+   "nightmare_evidence": "Ultraviolet",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Necháva zvláštne odtlačky (napr. šesť prstov).",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pri love na chvíľu mení podobu.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Foť a prezeraj odtlačky: šesť prstov alebo zvláštny tvar ruky.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Na Nightmare/Insanity chýba UV."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Obambo",
+   "name": "Obambo",
+   "evidence": [
+    "Ultraviolet",
+    "Writing",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "65%",
+   "hunt_sanity_low": "10%",
+   "hunt_sanity_high": "65%",
+   "min_speed": 1.45,
+   "max_speed": 1.96,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Strieda pokojnú a agresívnu náladu zhruba po 2 minútach.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "V agresívnej fáze loví od 65 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Spusti časovač Obambo na karte a sleduj, či sa aktivita a rýchlosť menia v cykloch.",
+      "definitive": false
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Loví nad 65 % bez prekliateho predmetu."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Oni",
+   "name": "Oni",
+   "evidence": [
+    "EMF 5",
+    "Freezing",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Veľmi aktívny, často sa ukazuje.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pri love je viac viditeľný.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Sleduj, ako dlho je pri love viditeľný oproti neviditeľnému.",
+      "definitive": false
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Urobil hmlový event (obláčik dymu)."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Onryo",
+   "name": "Onryo",
+   "evidence": [
+    "Ghost Orbs",
+    "Spirit Box",
+    "Freezing"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "60%",
+   "hunt_sanity_low": "40%",
+   "hunt_sanity_high": "60%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Plameň ho blokuje pred lovom.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Po treťom sfúknutom plameni môže loviť.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Zapáľ v miestnosti sviečky a sleduj, či po tretej sfúknutej začne lov.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Sám zapálil sviečku alebo krb."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Phantom",
+   "name": "Phantom",
+   "evidence": [
+    "Spirit Box",
+    "Ultraviolet",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Na fotke zmizne.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pohľad naň uberá príčetnosť a pri love bliká menej často.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Odfoť ho pri prejave. Ak na fotke nie je a fotka nie je rušená, je to Phantom.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Na čistej fotke ho vidno."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Poltergeist",
+   "name": "Poltergeist",
+   "evidence": [
+    "Spirit Box",
+    "Ultraviolet",
+    "Writing"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Hádže veľa vecí, aj viac naraz.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Bez vecí v okolí je takmer bezmocný.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Urob kopu drobných vecí a počkaj, kým ich rozhádže naraz.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Loví pri kope vecí a nič nehodí."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Raiju",
+   "name": "Raiju",
+   "evidence": [
+    "EMF 5",
+    "Ghost Orbs",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "65%",
+   "min_speed": 1.7,
+   "max_speed": 2.5,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Pri zapnutej elektronike je rýchlejší a loví od 65 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Ruší prístroje na väčšiu vzdialenosť.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Nechajte na chodbe zapnuté prístroje a počúvaj, či pri nich zrýchli.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Pri bežiacich prístrojoch nezrýchli."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Revenant",
+   "name": "Revenant",
+   "evidence": [
+    "Ghost Orbs",
+    "Freezing",
+    "Writing"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.0,
+   "max_speed": 3.0,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 0,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Kým ťa nenájde, je veľmi pomalý.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Keď ťa zistí, šprintuje.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Skry sa a počúvaj: pomalé kroky, ktoré sa po objavení hráča prudko zrýchlia.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Chodí normálne, aj keď nikoho nenašiel."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Shade",
+   "name": "Shade",
+   "evidence": [
+    "EMF 5",
+    "Freezing",
+    "Writing"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "35%",
+   "hunt_sanity_low": "35%",
+   "hunt_sanity_high": "35%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Plachý: neloví, keď je hráč s ním v miestnosti.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Loví až pod 35 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Ostaň v jeho miestnosti s nízkou príčetnosťou a sleduj, či tam lov nikdy nezačne.",
+      "definitive": false
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Začal lov, keď v miestnosti stál hráč."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Spirit",
+   "name": "Spirit",
+   "evidence": [
+    "EMF 5",
+    "Spirit Box",
+    "Writing"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Nemá nápadnú vlastnosť.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Kadidlo mu bráni loviť 180 sekúnd.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Pri nízkej príčetnosti ho vydymi a stopni čas. Žiadny lov do 3 minút ukazuje na Spirita.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Lovil za 90 až 180 sekúnd po kadidle."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Thaye",
+   "name": "Thaye",
+   "evidence": [
+    "Ghost Orbs",
+    "Writing",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "75%",
+   "hunt_sanity_low": "15%",
+   "hunt_sanity_high": "75%",
+   "min_speed": 1.0,
+   "max_speed": 2.75,
+   "alt_speed": null,
+   "speed_is_range": 1,
+   "has_los": 0,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Spočiatku rýchly a aktívny, postupne starne a slabne.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Keď ťa vidí, nezrýchľuje.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Ostávajte pri ňom a porovnajte lovy: ďalší bude pomalší. Spýtaj sa na vek Ouija doskou dvakrát.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Zrýchľuje, keď ťa naháňa a vidí."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "The Mimic",
+   "name": "The Mimic",
+   "evidence": [
+    "Spirit Box",
+    "Freezing",
+    "Ultraviolet"
+   ],
+   "nightmare_evidence": "Ghost Orbs",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "10%",
+   "hunt_sanity_high": "100%",
+   "min_speed": 0.4,
+   "max_speed": 3.0,
+   "alt_speed": null,
+   "speed_is_range": 1,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Napodobňuje vlastnosti a rýchlosti iných duchov.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Vždy má navyše falošné Orby.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Hľadaj Orby ako štvrtý dôkaz a správanie, ktoré sa medzi lovmi mení.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Máš D.O.T.S., EMF 5 alebo zápis do knihy."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "The Twins",
+   "name": "The Twins",
+   "evidence": [
+    "EMF 5",
+    "Spirit Box",
+    "Freezing"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.5,
+   "max_speed": 1.9,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Dvojčatá: jedno je rýchlejšie, druhé pomalšie.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Vedia dve interakcie ďaleko od seba takmer naraz.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Porovnaj rýchlosť krokov počas viacerých lovov a sleduj dve interakcie do 2 sekúnd.",
+      "definitive": false
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "S istotou ich nevylúčiš, porovnávaj lovy."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Wraith",
+   "name": "Wraith",
+   "evidence": [
+    "EMF 5",
+    "Spirit Box",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Nikdy nestúpi do soli.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Môže sa preniesť k hráčovi a zanechá po sebe EMF.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Nasyp súvislú čiaru soli cez dvere a daj tam pohybový senzor. Senzor hlási a soľ je nedotknutá = Wraith. Pozor na rozzúreného Gallu.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "V soli sú stopy."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Yokai",
+   "name": "Yokai",
+   "evidence": [
+    "Ghost Orbs",
+    "Spirit Box",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "80%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Rozprávanie pri ňom ho provokuje, loví už od 80 %.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Pri love počuje len asi do 2,5 m.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Skry sa o kus ďalej a rozprávaj. Ak ťa nepočuje, ukazuje to na Yokaia.",
+      "definitive": true
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Nájde skrytého hráča po hlase cez miestnosť."
+     }
+    ]
+   }
+  },
+  {
+   "ghost": "Yurei",
+   "name": "Yurei",
+   "evidence": [
+    "Ghost Orbs",
+    "Freezing",
+    "DOTs"
+   ],
+   "nightmare_evidence": "",
+   "hunt_sanity": "50%",
+   "hunt_sanity_low": "50%",
+   "hunt_sanity_high": "50%",
+   "min_speed": 1.7,
+   "max_speed": null,
+   "alt_speed": null,
+   "speed_is_range": 0,
+   "has_los": 1,
+   "wiki": {
+    "tells": [
+     {
+      "data": "Rýchlejšie uberá príčetnosť a hýbe dverami aj pri love.",
+      "include_on_card": true,
+      "is_0_evi": true
+     },
+     {
+      "data": "Kadidlo v jeho miestnosti ho tam na chvíľu uzavrie.",
+      "include_on_card": true,
+      "is_0_evi": true
+     }
+    ],
+    "behaviors": [],
+    "abilities": [],
+    "confirmation_tests": [
+     {
+      "type": "Behavior",
+      "data": "Sleduj dvere: pri love ich otvára a zatvára.",
+      "definitive": false
+     }
+    ],
+    "elimination_tests": [
+     {
+      "type": "Behavior",
+      "data": "Mimo lovu pohne dverami len kúsok."
+     }
+    ]
+   }
+  }
+ ]
+}

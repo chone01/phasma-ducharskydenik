@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Duchařský deník | Phasmophobia tahák CZ/SK</title>
+    <meta name="description" content="Český a slovenský tahák pro Phasmophobii: důkazy, duchové, testy, rychlost kroků a časovače.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=0">
+    <script src="jquery/jquery-3.6.2.min.js"></script>
+    <script src="scripts-v10/ghost_template-v2.js"></script>
+    <link rel="stylesheet" href="styles-v10/style-v17.css"/>
+    <link rel="stylesheet" href="styles-v10/style-mobile-v9.css"/>
+    <link rel="stylesheet" href="themes-v10/themes-v1.css"/>
+    <link rel="stylesheet" href="wiki-v10/wiki-v2.css">
+    <link rel="stylesheet" href="styles-v10/sparkles-v1.css">
+    <link rel="stylesheet" href="styles-v10/denik.css">
+</head>
+
+<body>
+    <div id="page-loading"><div id="page-loading-status">Otevírám deník…</div></div>
+    <div id="resetMenu" style="display: none;">
+        <button onclick="resetGhosts()">{{reset_ghosts}}</button>
+        <button onclick="resetFilters()">{{reset_filters}}</button>
+        <button onclick="resetNoSave()">{{reset_all}}</button>
+    </div>
+
+    
+
+    <div id="blood-moon-effect-top"></div>
+    <div id="blood-moon-effect-bottom"></div>
+    <div id="particle-container"></div>
+    <canvas id="particle-canvas"></canvas>
+    <canvas id="particle-theme-canvas"></canvas>
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    <div id="blackout_calibrate" style="display: none;">
+        <div id="info_box_calibrate">
+            <span class="icon" onclick="showCalibrate();toggle_calibration(false,true);"></span>
+            <h3>{{calibrate}}</h3>
+            <div id="cal_tap_intro" class="info_text" style="display:none;">{{calibrate_running}}</div>
+            <button id="calibration-tap" class="yfont" onmousedown="bpm_tap()" style="display:none;">
+                <div>{{tap}}</div>
+            </button>
+            <div id="calibration-bar" class="calibration-bar" style="display:none;">
+                <div id="calibration-progress" class="calibration-progress"></div>
+            </div>
+            <h4 id="cal_complete" style="display:none;"></h4>
+            <h1 id="new_offset" style="display:none;"></h1>
+            <div id="cal_intro" class="info_text">{{calibrate_intro}}</div>
+            <div id="cal_instructions" class="info_text">
+                <ol style="margin:10px 0px 0px 0px; padding:5px; font-size: 10px;">
+                    <li>
+                        <b>{{calibrate_1_header}}:</b><br>{{calibrate_1}}
+                    </li>
+                    <li>
+                        <b>{{calibrate_2_header}}:</b><br>{{calibrate_2}}
+                    </li>
+                    <li>
+                        <b>{{calibrate_3_header}}:</b><br>{{calibrate_3}}
+                    </li>
+                </ol>
+            </div>
+            <button id="calibration" class="yfont" onclick="toggle_calibration()">{{start}}</button>
+        </div>
+    </div>
+
+    <div id="blackout_image" style="display: none;" onclick="zoomOutImage()">
+        <img loading="lazy" id="zoom_image" src="" onclick="zoomOutImage()">
+        <div id="blackout_image_subtitle" style="display: none;"></div>
+    </div>
+
+    
+
+    <div id="settings_box" class="side-menu" style="left: -1000px;" ontouchstart="lock(event)" ontouchend="move(event,{'left': [showSideMenu,['settings']]})">
+        <div id="settings_tab" onclick="showSideMenu('settings')" onpointerdown="tabDown(event,'settings')" onpointermove="tabMove(event,'settings')" onpointerup="tabEnd(event,'settings')" onpointercancel="tabEnd(event,'settings')">
+            <img class="settings_icon" src="imgs/settings.png">
+        </div>
+        <span class="icon" onclick="showSideMenu('settings')"></span>
+
+        <div class="moving_content">
+            <div class="settings_title yfont white">{{settings}}</div>
+            <div class="title_note">( '◄' {{to_close}} )</div>
+
+            <div class="info_block">
+                <div class="modifier_volume yfont white">{{speed_offset}}</div>
+                <div id="speed_offset">
+                    <span id="minus_speed" class="speed_icon" onclick="adjustOffset(-1);setTempo();saveSettings();">-1</span>
+                    <span id="minus_speed" class="speed_icon" onclick="adjustOffset(-0.1);setTempo();saveSettings();">-.1</span>
+                    <span id="offset_value"> 0.0% </span>
+                    <span id="minus_speed" class="speed_icon" onclick="adjustOffset(0.1);setTempo();saveSettings();">+.1</span>
+                    <span id="minus_speed" class="speed_icon" onclick="adjustOffset(1);setTempo();saveSettings();">+1</span>
+                </div>
+                <button id="calibrate-button" class="yfont" onclick="showCalibrate();">{{calibrate}}</button>
+                <div class="modifier_note">({{adjust_speed}})</div>
+                <hr>
+                <div class="modifier_volume yfont white">{{speed_filter_logic}}</div>
+                <div class="speed_logic_select">
+                    <span>{{or}}</span>
+                    <label for="speed_logic_type" onchange="filter();saveSettings();">
+                        <input type="checkbox" name="" id="speed_logic_type">
+                        <div class="toggle"></div>
+                    </label>
+                    <span>{{and}}</span>
+                </div>
+                <hr>
+                <div class="modifier_volume yfont white">{{bpm_to_ms}}</div>
+                <div class="speed_logic_select">
+                    <span>{{exact}}</span>
+                    <label for="bpm_type" onchange="bpm_calc(true);saveSettings();">
+                        <input type="checkbox" name="" id="bpm_type">
+                        <div class="toggle"></div>
+                    </label>
+                    <span>{{rounded}}</span>
+                </div>    
+                <hr>
+                <div class="modifier_volume yfont white">{{volume_and_timers}}</div>
+                <input type="range" id="modifier_volume" name="volume" 
+                    min="0" max="100" step="2" default="50" onchange="setVolume();saveSettings();">
+                <div class="modifier_volume_labels">
+                    <div class="modifier_volume_label">0%</div>
+                    <div class="modifier_volume_label">25%</div>
+                    <div class="modifier_volume_label">50%</div>
+                    <div class="modifier_volume_label">75%</div>
+                    <div class="modifier_volume_label">100%</div>
+                </div>
+                <div class="modifier_option">
+                    <input type="checkbox" id="mute_broadcast" name="mute_broadcast" class="settings_check" onclick="mute_broadcast();saveSettings();"><label for="mute_broadcast">{{mute_broadcast}}</label>
+                </div>
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="mute_timer_countdown" name="mute_timer_countdown" class="settings_check" onclick="mute('countdown');saveSettings();"><label for="mute_timer_countdown">{{mute_countdown}}</label>
+                </div>
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="mute_timer_toggle" name="mute_timer_toggle" class="settings_check" onclick="mute('toggle');saveSettings();"><label for="mute_timer_toggle">{{mute_toggle}}</label>
+                </div>
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="timer_count_up" name="timer_count_up" class="settings_check" onclick="toggleCountup();saveSettings();"><label for="timer_count_up">{{timer_count_up}}</label>
+                </div>
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="timer_split" name="timer_split" class="settings_check" onclick="saveSettings();"><label for="timer_split">{{split_timer}}</label>
+                </div>  
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="timer_auto_start_cooldown" name="timer_split" class="settings_check" onclick="saveSettings();"><label for="timer_auto_start_cooldown">{{auto_start_cooldown}}</label>
+                </div>  
+                <hr>
+                <div class="modifier_volume yfont white">{{ghost_cards}}</div> 
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="force_selection" name="force_selection" class="settings_check" onclick="saveSettings();"><label for="force_selection">{{force_selection}}</label>
+                </div>  
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="adaptive_evidence" name="adaptive_evidence" class="settings_check" onclick="filter();saveSettings();"><label for="adaptive_evidence">{{adaptive_evidence}}</label>
+                </div>     
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="hide_descriptions" name="hide_descriptions" class="settings_check" onclick="toggleDescriptions();saveSettings();"><label for="hide_descriptions">{{hide_behaviors}}</label>
+                </div>
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="hide_sanity_speed" name="hide_sanity_speed" class="settings_check" onclick="toggleSanitySpeed();saveSettings();"><label for="hide_sanity_speed">{{hide_sanity_speed}}</label>
+                </div>
+                <div class="modifier_option less_pad" style="flex-direction: column; align-items: flex-start; margin-top: 5px;">
+                    {{ghost_card_layout}}<br>
+                    <select id="card_format" class="num_evidence" style="margin-top: 5px;" onchange="changeLayout();saveSettings();">
+                        <option value="0">{{layout_default}}</option>
+                        <option value="1">{{layout_1}}</option>
+                        <option value="2">{{layout_2}}</option>
+                    </select>
+                </div> 
+                <hr>
+                <div class="modifier_volume yfont white">{{graphics}}</div> 
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="disable_particles" name="disable_particles" class="settings_check" onclick="startBloodMoonParticles();changeTheme();saveSettings();"><label for="disable_particles">{{disable_particles}}</label>
+                </div>
+                <hr>
+                <div class="modifier_volume yfont white">{{misc}}</div> 
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="persist_modes" name="persist_modes" class="settings_check" onclick="saveSettings();"><label for="persist_modes">{{persist_modes}}</label>
+                </div>   
+                <div class="modifier_option less_pad">
+                    <input type="checkbox" id="keep_alive" name="keep_alive" class="settings_check" onclick="toggleKeepAlive(this);saveSettings();"><label for="keep_alive">{{keep_alive}}</label>
+                </div>  
+            </div>
+            <div id="session">C: -</div>
+            <div id="prev-session">P: -</div>
+            <div class="clear_cache_button" onclick="force_reload()">{{data_refresh}}</div>
+        </div>
+    </div>
+
+    
+
+    
+
+    
+
+    <div id="wiki_box" class="side-menu" style="left: -1000px;" ontouchstart="lock(event)" ontouchend="move(event,{'left': [showSideMenu,['wiki']]})">
+        <div id="wiki_tab" onclick="showSideMenu('wiki')" onpointerdown="tabDown(event,'wiki')" onpointermove="tabMove(event,'wiki')" onpointerup="tabEnd(event,'wiki')" onpointercancel="tabEnd(event,'wiki')">
+            <div class="tab_rotate">{{guides}}</div>
+            <div id="guide_tab_footstep" style="display: none;"></div>
+        </div>
+        <span class="icon" onclick="showSideMenu('wiki')"></span>
+
+        <div class="moving_content">
+            <div class="settings_title yfont white">{{guides}}</div>
+            <div class="title_note">( '◄' {{to_close}}, 'G' {{to_toggle}})</div>
+            <div id="wiki-body" class="info_block"></div>
+
+            
+            
+            
+        </div>
+    </div>
+
+    
+
+    <div id="search_box" style="right:-36px;">
+        <div id="search_tab" onclick="showSearch();">
+            <img src="imgs/search.png" width="24px"/>
+        </div>
+        <span class="icon" onclick="showSearch()"></span>
+
+        <div class="moving_content">
+            <div class="settings_title yfont white">{{search}}</div>
+            <input type="text" id="search_bar" placeholder="{{search}}..." onkeyup="search()">
+            <div class="info_block" id="search_results_block" style="min-height: 10px;">
+            </div>
+        </div>
+    </div>
+
+    
+
+    <div id="lang_blockout" class="blockout" style="display: none;" onclick="showLanguage()"></div>
+    <div id="language_box" style="right:-36px;">
+        <div id="language_tab" onclick="showLanguage();">
+            <img src="imgs/langauge.png" width="24px"/>
+        </div>
+        <span class="icon" onclick="showLanguage()"></span>
+
+        <div class="moving_content">
+            <div class="settings_title yfont white">
+                <select name="language" id="language" class="language" onchange="location.href=location.pathname+'?lang='+this.value"><option value="cz">Čeština</option><option value="sk">Slovenčina</option></select>
+            </div>
+        </div>
+    </div>
+
+    
+    
+
+    
+    </div>
+
+    
+
+    
+
+    
+    
+    <div class="data">
+        <div id="menu" class="menu" ontouchstart="lock(event)" ontouchend="move(event,{'left':[toggleFilterTools,[]],'right':[toggleFilterTools,[]],'down':[closeMenu,[]]})">
+            <div id="menu_tab" onpointerdown="menuTabDown(event)" onpointermove="menuTabMove(event)" onpointerup="menuTabEnd()" onpointercancel="menuTabEnd()" onclick="toggleMenu()">▲ ▲ ▲</div>
+            <div class="tools-filter-buttons">
+                <button id="show_filter_button" class="filter_tool_button filter_tool_button_live" onclick="showMenu()">{{filters}}</button>
+                <button id="show_tool_button" class="filter_tool_button filter_tool_button_back" onclick="toggleFilterTools();showMenu();">{{tools}}</button>
+            </div>
+            <div id="tools-content" class="tools-content" style="display: none;">
+                <div class="timer_title yfont white">
+                    {{timers}}
+                    <img id="blood-moon-icon-2" class="blood-moon-icon" src="imgs/moon-w.png" title="{{blood_moon_weather}}" onclick="toggleBloodMoon();bpm_calc(true);saveSettings();">
+                    <div id="minion-icon-2" style="display:none;" class="minion-modifiers">
+                        <div class="minion-modifier-arrow" onclick="toggleForestMinion(-1);bpm_calc(true);saveSettings();" title="{{forest_minion_ran_away}}" >-</div>
+                        <div id="forest-minion-mod-2" class="forest-minion-mod">0</div>
+                        <img id="forest-minion-icon-2" class="forest-minion-icon" src="imgs/minion-w.png" ">
+                        <div class="minion-modifier-arrow" onclick="toggleForestMinion(1);bpm_calc(true);saveSettings();" title="{{forest_minion_jump_scare}}" >+</div>
+                    </div>
+                    <img id="coal-icon-2" class="coal-icon" src="imgs/coal-w.png" title="{{coal_weather}}" onclick="toggleCoal();bpm_calc(true);saveSettings();">
+                </div>
+                <div class="timers">
+                    <div class="timer_block">
+                        <div class="modifier_smudge_timer yfont white" onclick="toggle_timer();send_timer();">
+                            {{smudge}}
+                        </div>
+                        <div class="line_labels" onclick="toggle_timer();send_timer();">
+                            <div class="spirit_line_label">{{Spirit}}</div>
+                            <div class="demon_line_label">{{Demon}}</div>
+                        </div>
+                        <div id="progress" class="progress" onclick="toggle_timer();send_timer();">
+                            <div id="play_button" class="play_button">
+                                <ion-icon name="play" id="play_button_icon"></ion-icon>
+                            </div>
+                            <div id="progressBar" class="progressBar">
+                                <div id="progressBarInner" class="bar"></div>
+                                <div class="demon_line"></div>
+                                <div class="ghost_line"></div>
+                                <div class="spirit_line"></div>
+                            </div>
+                            <div id="time_left" class="time_left" onclick="toggle_timer();send_timer();">
+                                <span id="minute">03</span>:<span id="second">00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="timer_block">
+                        <div class="modifier_smudge_timer yfont white" onclick="toggle_cooldown_timer();send_cooldown_timer();">
+                            {{cooldown}}
+                        </div>
+                        <div class="line_labels" onclick="toggle_cooldown_timer();send_cooldown_timer();">
+                            <div class="cooldown_demon_line_label">{{Demon}}</div>
+                        </div>
+                        <div id="cooldownProgress" class="progress" onclick="toggle_cooldown_timer();send_cooldown_timer();">
+                            <div id="play_cooldown_button" class="play_button">
+                                <ion-icon name="play" id="play_cooldown_button_icon"></ion-icon>
+                            </div>
+                            <div id="cooldownProgressBar" class="progressBar">
+                                <div id="cooldownProgressBarInner" class="bar"></div>
+                                <div class="ghost_line"></div>
+                                <div class="demon_line"></div>
+                            </div>
+                            <div id="time_left_cooldown" class="time_left" onclick="toggle_cooldown_timer();send_cooldown_timer();">
+                                <span id="minute_cooldown">00</span>:<span id="second_cooldown">25</span>
+                            </div>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="timer_block">
+                        <div class="modifier_smudge_timer yfont white" onclick="toggle_hunt_timer();send_hunt_timer();">
+                            {{hunt}}
+                            <div class="hunt_size_label">{{map}}: S, {{hunt}}: L</div>
+                        </div>
+                        <div class="line_labels" onclick="toggle_hunt_timer();send_hunt_timer();">
+                            <div class="hunt_cursed_line_label">{{cursed}}</div>
+                            <div class="hunt_obambo_line_label">{{Obambo}}</div>
+                        </div>
+                        <div id="huntProgress" class="progress" onclick="toggle_hunt_timer();send_hunt_timer();">
+                            <div id="play_hunt_button" class="play_button">
+                                <ion-icon name="play" id="play_hunt_button_icon"></ion-icon>
+                            </div>
+                            <div id="huntProgressBar" class="progressBar">
+                                <div id="huntProgressBarInner" class="bar"></div>
+                                <div class="obambo_line"></div>
+                                <div class="normal_line"></div>
+                                <div class="obambo_cursed_line"></div>
+                                <div class="cursed_line"></div>
+                            </div>
+                            <div id="time_left_hunt" class="time_left" onclick="toggle_hunt_timer();send_hunt_timer();">
+                                <span id="minute_hunt">00</span>:<span id="second_hunt">50</span>
+                            </div>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="timer_block">
+                        <div class="modifier_smudge_timer yfont white" onclick="toggle_sound_timer();send_sound_timer();">
+                            {{sound}}
+                        </div>
+                        <div class="line_labels" onclick="toggle_sound_timer();send_sound_timer();">
+                            <div class="sound_myling_line_label">{{Myling}}</div>
+                        </div>
+                        <div id="soundProgress" class="progress" onclick="toggle_sound_timer();send_sound_timer();">
+                            <div id="play_sound_button" class="play_button">
+                                <ion-icon name="play" id="play_sound_button_icon"></ion-icon>
+                            </div>
+                            <div id="soundProgressBar" class="progressBar">
+                                <div id="soundProgressBarInner" class="bar"></div>
+                                <div class="normal_line"></div>
+                                <div class="myling_line"></div>
+                            </div>
+                            <div id="time_left_sound" class="time_left" onclick="toggle_sound_timer();send_sound_timer();">
+                                <span id="minute_sound">01</span>:<span id="second_sound">20</span>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="modifier_title yfont white">
+                    {{tools}}
+                </div>
+                <div class="modifier">
+                    <div class="modifier_ghost_speed yfont white">{{ghost_speed}}</div>
+                    <input type="range" id="ghost_modifier_speed" name="volume" 
+                        min="0" max="4" step="1" default="2" onchange="applyGhostSpeed();bpm_calc(true);saveSettings();">
+                    <div class="modifier_ghost_speed_labels">
+                        <div class="modifier_ghost_speed_label">50%</div>
+                        <div class="modifier_ghost_speed_label">75%</div>
+                        <div class="modifier_ghost_speed_label">100%</div>
+                        <div class="modifier_ghost_speed_label">125%</div>
+                        <div class="modifier_ghost_speed_label">150%</div>
+                    </div>
+                    <div class="modifier_sound_select">
+                        <img src="imgs/footsteps.png">
+                        <select id="modifier_sound_type" onchange="setSoundType();saveSettings();"><option value=0 selected>{{default}}</option><option value=1>{{gravel}}</option><option value=2>{{wood}}</option><option value=3>{{metal_stairs}}</option><option value=4>{{metronome}}</option></select>
+                    </div>
+                    <div class="modifier_note">({{click_to_hear_speed}})</div>
+                    <hr>
+                    <div class="modifier_bpm_finder yfont white">{{bpm_finder}}</div>
+                    <button id="tap" class="yfont" onmousedown="bpm_tap()">
+                        <div id="input_bpm">0<br>bpm</div>
+                        <div class="tap_info">{{tap}}<div class="tap_note">({{press_f}})</div></div>
+                        <div id="input_speed">0<br>m/s</div>
+                    </button>
+                    <canvas id="bpm_hist" height="85" width="150" style="cursor: pointer;" onclick="openWikiPath('hunts.los')"></canvas>
+                    <div id="tap_viz"></div>
+                    <div class="legend">
+                        <div class="legend_box" style="box-shadow: 0px 0px 4px 1px #dbd994"></div>
+                        <div class="modifier_note_2">{{match_base}}</div>
+                    </div>
+                    <div class="legend">
+                        <div class="legend_box" style="box-shadow: -3px 0px 2px -1px #dbd994;"></div>
+                        <div class="modifier_note_2">{{possible_los}}</div>
+                    </div>
+                    <div class="modifier_note_2">({{press_r}})</div>
+                    <div class="modifier_note_3">{{see_los_guide}}</div>
+                </div>
+            </div>
+            <div id="filter-content" class="filter-content">
+                <div class="evidence_title yfont white">
+                    {{evidence}}
+                    <img id="blood-moon-icon" class="blood-moon-icon" src="imgs/moon-w.png" title="{{blood_moon_weather}}" onclick="toggleBloodMoon();bpm_calc(true);saveSettings();">
+                    <div id="minion-icon" style="display:none;" class="minion-modifiers">
+                        <div class="minion-modifier-arrow" onclick="toggleForestMinion(-1);bpm_calc(true);saveSettings();" title="{{forest_minion_ran_away}}" >-</div>
+                        <div id="forest-minion-mod" class="forest-minion-mod">0</div>
+                        <img id="forest-minion-icon" class="forest-minion-icon" src="imgs/minion-w.png">
+                        <div class="minion-modifier-arrow" onclick="toggleForestMinion(1);bpm_calc(true);saveSettings();" title="{{forest_minion_jump_scare}}" >+</div>
+                    </div>
+                    <img id="coal-icon" class="coal-icon" src="imgs/coal-w.png" title="{{coal_weather}}" onclick="toggleCoal();bpm_calc(true);saveSettings();">
+                </div>
+                
+                <div class="difficulty_holder">
+                    
+                    <select name="num_evidence" id="num_evidence" class="num_evidence" onchange="checkDifficulty();showCustom();set_sanity_settings();setGhostSpeedFromDifficulty(this.value);updateMapDifficulty(this.value);bpm_calc(true);saveSettings();filter();flashMode();applyGhostSpeed();">
+                        <option value="3A">{{amateur}} (3)</option>
+                        <option value="3I">{{intermediate}} (3)</option>
+                        <option value="3">{{professional}} (3)</option>
+                        <option value="2">{{nightmare}} (2)</option>
+                        <option value="1">{{insanity}} (1)</option>
+                        <option value="0">{{apocalypse_iii}} (0)</option>
+                    </select>
+                </div>
+
+                <div id="custom_options" style="display: none;">
+                    <select name="cust_num_evidence" id="cust_num_evidence" class="cust_num_evidence" style="width: calc(50% - 2px); margin-right: 2px;" onchange="filter();flashMode();saveSettings();">
+                        <option value="3">{{evi}}: 3</option>
+                        <option value="2">{{evi}}: 2</option>
+                        <option value="1">{{evi}}: 1</option>
+                        <option value="0">{{evi}}: 0</option>
+                    </select>
+                    <select name="cust_hunt_length" id="cust_hunt_length" class="cust_num_evidence"  style="width: calc(50% - 2px); margin-left: 2px;" onchange="filter();updateMapDifficulty(this.value);saveSettings();">
+                        <option value="3A">{{hunt}}: {{low}}</option>
+                        <option value="3I">{{hunt}}: {{med}}</option>
+                        <option value="3">{{hunt}}: {{high}}</option>
+                    </select>
+                </div>
+
+                <div class="denik-label yfont white">{{ghost_speed}}</div><div class="seg" id="ghost_speed_seg"><button class="seg-btn speed-btn" onclick="setGhostSpeed(0)">50%</button><button class="seg-btn speed-btn" onclick="setGhostSpeed(1)">75%</button><button class="seg-btn speed-btn" onclick="setGhostSpeed(2)">100%</button><button class="seg-btn speed-btn" onclick="setGhostSpeed(3)">125%</button><button class="seg-btn speed-btn" onclick="setGhostSpeed(4)">150%</button></div>
+                <div id="game_mode" class="yfont white" style="display:none;">{{insanity}}</div>
+                <div id="evidence" class="evidence">
+                    <div class="dot-flashing"></div>
+                </div>
+
+                <div class="speed_title yfont white">
+                    {{speed}}
+                </div>
+                <div class="speed">
+                    <button id="Slow" class="tricheck white" name="speed" onclick="dualstate(this)" value="Slow">
+                        <div id="checkbox" class="neutral"><span class="icon"></span></div>
+                        <div class="label">{{slow}}</div>
+                    </button>
+                    <button id="Normal" class="tricheck white" name="speed" onclick="dualstate(this)" value="Normal">
+                        <div id="checkbox" class="neutral"><span class="icon"></span></div>
+                        <div class="label">{{speed_normal}}</div>
+                    </button>
+                    <button id="Fast" class="tricheck white" name="speed" onclick="dualstate(this)" value="Fast">
+                        <div id="checkbox" class="neutral"><span class="icon"></span></div>
+                        <div class="label">{{fast}}</div>
+                    </button>
+                    <hr>
+                    <button id="LOS" class="tricheck white" name="los" onclick="tristate(this)" value="LOS">
+                        <div id="checkbox" class="neutral"><span class="icon"></span></div>
+                        <div class="label label-font-s">{{los_speed_up}}</div>
+                    </button>
+                </div>
+                <div class="hunt_sanity_title yfont white">
+                    {{hunt_sanity}}
+                </div>
+                <div class="hunt_sanity">
+                    <button id="Late" class="tricheck white" name="hunt-sanity" onclick="dualstate(this,false,true)" value="Late">
+                        <div id="checkbox" class="neutral"><span class="icon"></span></div>
+                        <div class="label">{{late}} <span class="hunt_sanity_num">(&lt;40%)</span></div>
+                    </button>
+                    <button id="Average" class="tricheck white" name="hunt-sanity" onclick="dualstate(this,false,true)" value="Average">
+                        <div id="checkbox" class="neutral"><span class="icon"></span></div>
+                        <div class="label">{{sanity_normal}} <span class="hunt_sanity_num">(>40%)</span></div>
+                    </button>
+                    <button id="Early" class="tricheck white" name="hunt-sanity" onclick="dualstate(this,false,true)" value="Early">
+                        <div id="checkbox" class="neutral"><span class="icon"></span></div>
+                        <div class="label">{{early}} <span class="hunt_sanity_num">(>50%)</span></div>
+                    </button>
+                    <button id="VeryEarly" class="tricheck white" name="hunt-sanity" onclick="dualstate(this,false,true)" value="VeryEarly">
+                        <div id="checkbox" class="neutral"><span class="icon"></span></div>
+                        <div class="label">{{very_early}} <span class="hunt_sanity_num">(>75%)</span></div>
+                    </button>
+                </div>
+
+            <div class="denik-label yfont white">{{map_size}}</div><div class="seg"><button class="seg-btn size-btn on" onclick="setMapSize('S',this)">{{small}}</button><button class="seg-btn size-btn" onclick="setMapSize('M',this)">{{medium}}</button><button class="seg-btn size-btn" onclick="setMapSize('L',this)">{{large}}</button></div><div id="cur_map" style="display:none"><div class="map_size s">S</div></div>
+            <button id="reset" class="yfont standard_reset" onclick="reset()" onmouseenter="checkResetButton()" onmouseleave="resetResetButton()" oncontextmenu="showResetMenu(event)">{{reset}}</button>
+            <div id="active-users"><span id="current-version-label"></span></div>
+            <div class="copyright credit">{{credit}}</div>
+            </div>
+            
+        </div>
+
+        <div id="cards" class="cards" onscroll="updateScaling()"><div class="dot-flashing"></div></div>
+    </div>
+
+    
+    <input type="checkbox" id="priority_sort" onchange="prioritySort();saveSettings();"><label for="priority_sort" title="{{sort_ghosts}}"><img id="sort_img" src="imgs/not-sort-icon.png"></label>
+    <div id="eye" onclick="revive()" title="{{show_manually_hidden_ghosts}}"><img src="imgs/eye.png"></div>
+
+
+    <div id="compat" style="display:none"><select id="theme"><option value="Default" selected></option></select><select id="cust_starting_sanity"><option value="100" selected></option></select><select id="cust_sanity_pill_rest"><option value="7" selected></option></select><select id="cust_sanity_drain"><option value="100" selected></option></select><select id="cust_lobby_type"><option value="solo" selected></option></select><input type="checkbox" id="map_event_check_box"><select id="map-type"><option value="0" selected></option></select><input type="checkbox" id="voice_prefix"><span id="map_size_info"></span><span id="max_num_lights"></span></div>
+    <script src="scripts-v10/utils-v2.js"></script>
+    <script src="scripts-v10/mobile-v2.js"></script>
+    <script src="themes-v10/themes-v2.js"></script>
+    <script src="scripts-v10/audio_controller-v1.js"></script>
+    <script src="scripts-v10/metronome-v7.js"></script>
+    <script src="scripts-v10/timer-v4.js"></script>
+    <script src="wiki-v10/wiki-v2.js"></script>
+    <script src="scripts-v10/filter-v15.js"></script>
+    <script src="scripts-v10/sanity-v1.js"></script>
+    <script src="scripts-v10/search-v3.js"></script>
+    <script src="scripts-v10/sparkles-v1.js"></script>
+    <script src="scripts-v10/lang.js"></script>
+    <script src="scripts-v10/app.js"></script>
+    <script>
+    document.onclick = hideResetMenu;
+    if(window.matchMedia("screen and (pointer: coarse) and (max-device-width: 600px)").matches){
+        document.getElementById("settings_box").style.left = "-100%"; document.getElementById("wiki_box").style.left = "-100%"
+    } else { document.getElementById("settings_box").style.left = "0px"; document.getElementById("wiki_box").style.left = "0px" }
+    window.addEventListener("load", () => loadAll().catch(e => { console.error(e); document.getElementById("page-loading-status").innerText = "Data se nepodařilo načíst, obnov stránku." }))
+    </script>
+</body>
+</html>
